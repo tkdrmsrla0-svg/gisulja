@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>기술자 무료 자료실 10종 — 혼자서도 되게 | 바른웍스</title>
+<meta name="description" content="검색하면 누구나 알지만 아무도 안 하는 걸, 한자리에. 1인 기술자가 검색되고 단가 안 깎이는 브랜드가 되는 실전 자료 10종 — 무료로 다 드립니다.">
+<!-- 카톡/오픈그래프 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바른웍스">
+<meta property="og:title" content="기술자 무료 자료실 10종 — 무료만으로 혼자 되게">
+<meta property="og:description" content="검색하면 누구나 알지만 아무도 안 하는 걸 한자리에. 상위노출·포지셔닝·견적·후기·단골까지 실전 10종, 무료로.">
+<meta property="og:image" content="https://tkdrmsrla0-svg.github.io/gisulja/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tkdrmsrla0-svg.github.io/gisulja/free-kit.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1c2e3c; --gold:#b4965a; --gold-soft:#d8be8a; --cream:#fcfbf8;
+    --green:#285a46; --ink:#23292e; --sub:#6b7176; --line:#e3ddd0;
+    --card:#ffffff; --soft:#f4f0e8; --pink:#f7e9ec; --mint:#e7f1ec; --yellow:#fbf3da;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nanum Myeongjo',serif;background:var(--cream);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .sans{font-family:-apple-system,'Malgun Gothic',sans-serif}
+
+  /* topbar */
+  header.topbar{position:sticky;top:0;z-index:100;background:var(--navy);color:var(--cream);border-bottom:3px solid var(--gold)}
+  .topbar .inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:13px 22px;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand .mark{width:36px;height:36px;border:2px solid var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800}
+  .brand b{font-size:16px;letter-spacing:.5px}
+  .brand span{display:block;font-size:11px;color:#b9c4cc}
+  .topbar a.home{font-size:13px;color:#cdd6dd;border:1px solid rgba(216,190,138,.4);border-radius:7px;padding:7px 13px}
+  .topbar a.home:hover{background:rgba(180,150,90,.18);color:#fff}
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,#24404f 100%);color:var(--cream);text-align:center;padding:64px 22px 56px}
+  .hero .eyebrow{color:var(--gold-soft);letter-spacing:3px;font-size:13px;margin-bottom:16px}
+  .hero h1{font-size:34px;font-weight:800;line-height:1.4;color:#fff;margin-bottom:18px}
+  .hero p{color:#cdd6dd;font-size:16px;max-width:640px;margin:0 auto}
+  .hero .note{margin-top:22px;display:inline-block;background:rgba(180,150,90,.14);border:1px solid var(--gold);border-radius:30px;padding:9px 22px;color:var(--gold-soft);font-size:14px}
+
+  /* insider intro */
+  .intro{max-width:760px;margin:0 auto;padding:44px 22px 6px}
+  .intro .quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:24px 26px;font-size:16px;color:#3a4248}
+  .intro .quote b{color:var(--navy)}
+
+  /* list */
+  main{max-width:760px;margin:0 auto;padding:24px 22px 70px}
+  .count{text-align:center;color:var(--sub);font-size:14px;margin:18px 0 22px}
+  details.kit{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;transition:.15s}
+  details.kit[open]{border-color:var(--gold);box-shadow:0 10px 28px rgba(28,46,60,.08)}
+  details.kit>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;padding:18px 22px}
+  details.kit>summary::-webkit-details-marker{display:none}
+  .knum{flex:none;width:40px;height:40px;border-radius:10px;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+  .ktit{flex:1}
+  .ktit b{display:block;font-size:17px;color:var(--navy);line-height:1.4}
+  .ktit small{color:var(--sub);font-size:13px}
+  .kchev{flex:none;color:var(--gold);font-size:13px;font-weight:700}
+  details.kit[open] .kchev::after{content:"닫기 ▴"}
+  details.kit:not([open]) .kchev::after{content:"열기 ▾"}
+  .kbody{padding:4px 24px 24px;border-top:1px solid var(--line);margin-top:2px}
+  .kbody h4{color:var(--green);font-size:15px;margin:18px 0 8px}
+  .kbody p{margin-bottom:10px;font-size:15px}
+  .why{background:var(--mint);border-radius:9px;padding:12px 16px;font-size:14px;color:#2f5a48;margin:14px 0}
+  .pdfget{margin:2px 0 4px}
+  .pdfget a{display:inline-block;background:var(--green);color:#fff;border-radius:8px;padding:9px 16px;font-size:14px;font-weight:700}
+  .pdfget a:hover{background:#1f4838}
+
+  ul.check{list-style:none;margin:6px 0}
+  ul.check li{padding:7px 0 7px 30px;position:relative;font-size:15px;border-bottom:1px dashed var(--line)}
+  ul.check li:last-child{border-bottom:none}
+  ul.check li::before{content:"☐";position:absolute;left:0;top:5px;color:var(--gold);font-size:17px}
+
+  .tmpl{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;padding:13px 17px;margin:10px 0;font-size:14.5px;color:#3a4248}
+  .tmpl b{color:var(--navy)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+  @media(max-width:540px){.ba{grid-template-columns:1fr}}
+  .ba .x{background:var(--pink);border-radius:9px;padding:12px 15px;font-size:14px}
+  .ba .o{background:var(--mint);border-radius:9px;padding:12px 15px;font-size:14px}
+  .ba .x b{color:#9c4a5a}.ba .o b{color:var(--green)}
+  .fill{background:var(--yellow);border-radius:9px;padding:14px 17px;font-size:15px;margin:10px 0;color:#7a5e1c}
+  .fill b{color:#8a6a1f}
+
+  .kcta{margin-top:18px;font-size:13.5px;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px}
+  .kcta a{color:var(--green);font-weight:700;text-decoration:underline}
+
+  /* bottom CTA */
+  .end{background:linear-gradient(135deg,var(--navy),#24404f);color:var(--cream);text-align:center;padding:54px 22px}
+  .end h2{font-size:25px;color:#fff;margin-bottom:12px;line-height:1.5}
+  .end p{color:#cdd6dd;font-size:15px;max-width:560px;margin:0 auto 22px}
+  .btn{display:inline-block;border-radius:30px;padding:14px 30px;font-weight:700;font-size:15px;margin:5px}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#a3854a}
+  .btn-ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(252,251,248,.5)}
+  .btn-ghost:hover{background:rgba(252,251,248,.12)}
+  footer{text-align:center;color:var(--sub);font-size:12.5px;padding:26px 22px 44px}
+  footer b{color:var(--navy)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand">
+      <div class="mark">바</div>
+      <div><b>바른웍스 무료 자료실</b><span>기술자 브랜드 메이커</span></div>
+    </div>
+    <a class="home" href="index.html">← 홈으로</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">무료로 다 드립니다</div>
+  <h1>검색하면 누구나 알지만<br>아무도 안 하는 걸, 한자리에.</h1>
+  <p>1인 기술자가 검색되고, 단가 안 깎이는 브랜드가 되는 실전 자료 10종.<br>무료만으로도 혼자 끝까지 갈 수 있게 만들었습니다.</p>
+  <div class="note">📌 다운로드 필요 없음 — 클릭하면 바로 펼쳐 봅니다</div>
+</section>
+
+<section class="intro">
+  <div class="quote">
+    안녕하세요. <b>기술자 브랜드 메이커</b>입니다.<br><br>
+    저는 '아끼는 무료'를 안 합니다. 현장에서 기술자들 마케팅을 직접 돌려보며 <b>진짜 통한 것만</b> 여기 풀었습니다.
+    어디서 베낀 이론이 아니라, 손님이 실제로 어떻게 검색하고 무엇에 지갑을 여는지 — 제가 본 그대로입니다.<br><br>
+    어차피 <b>할 사람만 합니다.</b> 그 한 사람을 위해 길을 전부 열어둘게요. 위에서부터 하나씩, 오늘 딱 하나만 따라 해보세요.
+  </div>
+</section>
+
+<main>
+  <a href="ebook-honest-tech.pdf" target="_blank" rel="noopener" style="display:block;background:linear-gradient(135deg,var(--navy),#24404f);color:var(--cream);border-radius:14px;padding:22px 24px;margin-bottom:8px;text-decoration:none">
+    <div style="font-size:12px;letter-spacing:2px;color:var(--gold-soft);margin-bottom:6px">📘 무료 전자책 · 먼저 읽어보세요</div>
+    <div style="font-size:19px;font-weight:800;color:#fff;line-height:1.45">실력은 동네 1등인데, 왜 전화는 남이 받을까</div>
+    <div style="font-size:13.5px;color:#cdd6dd;margin-top:6px">13년 현장을 지킨 기술자가 본 진실 — '정직한 기술이 이기는 시장' 이야기. <span style="color:var(--gold-soft);font-weight:700;text-decoration:underline">PDF로 받기 →</span></div>
+  </a>
+
+  <div class="count">총 10종 · 전부 무료 · 클릭해서 바로 보기</div>
+
+  <!-- 1 -->
+  <details class="kit" open>
+    <summary>
+      <div class="knum">1</div>
+      <div class="ktit"><b>블로그·플레이스 상위노출 체크리스트</b><small>검색 상위, 운이 아니라 체크리스트다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/01_상위노출체크리스트.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 상위노출은 비밀 기술이 아니라 '꾸준히 안 빠뜨리는 것'의 싸움이라서요. 아는데 안 하는 사람이 90%입니다.</div>
+      <h4>글 올리기 전, 이것만 확인</h4>
+      <ul class="check">
+        <li>제목에 <b>지역명 + 업종 + 상황</b>이 들어갔나 (예: "○○동 화장실 누수 새벽")</li>
+        <li>손님이 실제로 칠 말로 썼나 (전문용어 말고 '증상'으로)</li>
+        <li>현장 사진이 <b>직접 찍은 것</b>인가 (퍼온 사진은 신뢰도 깎임)</li>
+        <li>전·중·후 흐름이 글 안에 있나 (과정이 곧 증거)</li>
+        <li>첫 문단 안에 핵심 키워드가 한 번 자연스럽게 나오나</li>
+        <li>글이 너무 짧지 않나 (경험이 담긴 '내 글'이 얕은 글을 이깁니다)</li>
+        <li>같은 주제로 <b>꾸준히</b> 쌓고 있나 (한 방 < 누적)</li>
+        <li>연락 수단이 글 안에 한눈에 보이나</li>
+      </ul>
+      <div class="tmpl">네이버는 '출처가 믿을 만한가(블로그 지수)'와 '문서가 알찬가(품질)'를 같이 봅니다. 결국 <b>한 분야를 꾸준히, 진짜 경험으로</b> 쓰는 사람이 올라갑니다. 기교보다 누적입니다.</div>
+      <div class="kcta">막히는 항목이 있으면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 업종+지역 한 줄 남겨주세요. 어디부터 손볼지 짚어드립니다.</div>
+    </div>
+  </details>
+
+  <!-- 2 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">2</div>
+      <div class="ktit"><b>한 줄 포지셔닝 워크시트</b><small>'다 합니다'를 버리면 그 분야 1번이 된다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/02_포지셔닝워크시트.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — '이것저것 다 합니다'가 손님을 가장 빨리 놓치는 말이라서요. 좁혀야 검색에 걸리고, 좁혀야 기억에 남습니다.</div>
+      <h4>빈칸을 채워 한 문장으로</h4>
+      <div class="fill"><b>「저는 [누구]의 [어떤 문제]를 [어떻게] 해결합니다.」</b></div>
+      <div class="ba">
+        <div class="x"><b>전</b><br>"도배, 장판, 인테리어 다 합니다."</div>
+        <div class="o"><b>후</b><br>"오래된 집 곰팡이·들뜸 없이 10년 가는 도배로 끝냅니다."</div>
+      </div>
+      <h4>업종별 예시</h4>
+      <ul class="check">
+        <li>"오래된 빌라 사는 분의 곰팡이·결로를, 재발 없이 잡습니다."</li>
+        <li>"이사 앞둔 분의 급한 도배를, 하루 만에 깔끔하게 끝냅니다."</li>
+        <li>"새벽에 터진 누수를, 원인부터 찾아 두 번 안 부르게 합니다."</li>
+      </ul>
+      <div class="tmpl">이 한 줄이 <b>프로필·소개·글 제목의 기준</b>이 됩니다. 좁힌다고 다른 일을 못 받는 게 아니에요. <b>입구를 하나 또렷이 만드는 것</b>뿐입니다.</div>
+      <div class="kcta">내 한 줄이 안 잡히면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 업종+지역 남기면 같이 잡아드립니다.</div>
+    </div>
+  </details>
+
+  <!-- 3 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">3</div>
+      <div class="ktit"><b>네이버 플레이스 완성 체크리스트</b><small>검색하면 '먼저 보이는 집' 만들기</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/03_플레이스체크리스트.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 지역 손님은 대부분 플레이스(지도)부터 봅니다. 여기 비어 있으면, 실력과 상관없이 '없는 집'이 됩니다.</div>
+      <h4>플레이스, 이 칸들을 다 채웠나</h4>
+      <ul class="check">
+        <li>업체명에 <b>2번 포지셔닝 한 줄</b>의 핵심어가 들어갔나</li>
+        <li>대표 사진이 '현장/결과' 중심인가 (로고만 X)</li>
+        <li>소개글에 지역명 + 어떤 문제를 푸는지 명확한가</li>
+        <li>업종·메뉴(서비스 항목)를 빠짐없이 등록했나</li>
+        <li>영업시간·연락처·찾아오는 길이 정확한가</li>
+        <li>사진을 <b>정기적으로</b> 추가하나 (방치된 곳은 신호가 약합니다)</li>
+        <li>받은 리뷰에 <b>전부 답글</b>을 다나 (응대가 곧 신뢰)</li>
+        <li>방문 손님께 자연스럽게 리뷰를 부탁하나 (7번 자료 참고)</li>
+      </ul>
+      <div class="tmpl">플레이스 노출은 크게 <b>관련성·거리·인기도</b>로 움직입니다. 인기도는 결국 <b>리뷰·저장·꾸준한 업데이트</b>예요. 한 번 채우고 끝이 아니라, 살아있게 두는 게 핵심입니다.</div>
+      <div class="kcta">내 플레이스 점검이 필요하면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 남겨주세요.</div>
+    </div>
+  </details>
+
+  <!-- 4 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">4</div>
+      <div class="ktit"><b>현장 3컷 콘텐츠 공식</b><small>시공 1건 = 콘텐츠 1건, 시간 따로 안 든다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/04_현장3컷공식.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — "콘텐츠 올릴 시간이 없다"의 진짜 답이라서요. 새로 만들지 말고, <b>이미 한 일을 기록으로</b> 바꾸면 됩니다.</div>
+      <h4>현장에서 딱 3장만</h4>
+      <ul class="check">
+        <li><b>작업 전</b> — 문제 상태 (들뜬 장판, 곰팡이 벽, 새는 곳)</li>
+        <li><b>작업 중</b> — 손이 가는 과정 한 컷 (전문성이 보이는 순간)</li>
+        <li><b>작업 후</b> — 깔끔하게 끝난 결과</li>
+      </ul>
+      <h4>이 틀에 그대로 글쓰기</h4>
+      <div class="tmpl"><b>"이런 상태였습니다 → 이렇게 처리했고 → 이렇게 끝났습니다."</b><br>잘 쓰려 하지 마세요. <b>있는 그대로</b>가 제일 셉니다. 손님은 광고가 아니라 증거를 믿습니다.</div>
+      <div class="tmpl">규칙: <b>완벽한 1편보다 꾸준한 주 3편.</b> 신뢰는 한 방이 아니라 쌓임에서 옵니다.</div>
+      <div class="kcta">막히면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>.</div>
+    </div>
+  </details>
+
+  <!-- 5 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">5</div>
+      <div class="ktit"><b>단가 안 깎이는 견적 문구 7선</b><small>가격 옆에 '왜'를 붙이면 비교에서 빠진다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/05_견적문구7선.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 깎이는 기술자와 안 깎이는 기술자의 차이는 손재주가 아니라 <b>'어떻게 적느냐'</b>라서요. 같은 일도 표현이 값을 정합니다.</div>
+      <h4>견적서·문자에 이렇게</h4>
+      <ul class="check">
+        <li>"원인 진단부터 하고 시작합니다 — 엉뚱한 데 돈 안 쓰게."</li>
+        <li>"이 가격엔 <b>○개월 하자 보증</b>이 포함입니다."</li>
+        <li>"가구 이동·정리·마무리 청소까지 포함입니다."</li>
+        <li>"덧방 말고 <b>원인을 잡는</b> 작업이라 두 번 안 부릅니다."</li>
+        <li>"자재는 ○○ 등급을 씁니다(싼 자재로 견적 낮춘 곳과 다릅니다)."</li>
+        <li>"작업 후 사진으로 <b>어떻게 했는지</b> 다 남겨 드립니다."</li>
+        <li>(깎아달라 하면) "그 가격이면 <b>보증은 빼고</b> 진행할까요?"</li>
+      </ul>
+      <div class="tmpl">싸게가 아니라 <b>안심되게</b>. 안심은 가격보다 비싸게 팔립니다. 단, 보증·환불은 <b>진짜 지킬 수 있는 선</b>에서만 적으세요 — 못 지킬 약속은 신뢰를 한 번에 무너뜨립니다.</div>
+      <div class="kcta">내 업종 문구가 필요하면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 남겨주세요.</div>
+    </div>
+  </details>
+
+  <!-- 6 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">6</div>
+      <div class="ktit"><b>첫 문의 → 일감 상담 3단계 스크립트</b><small>견적부터 던지지 마라, 의사처럼 진단하라</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/06_상담3단계스크립트.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — "견적 보내드릴게요" 하고 끝나면 절반은 사라지거든요. <b>진단해주는 사람</b>에게 손님은 돈을 맡깁니다.</div>
+      <h4>이 순서대로 (질문 → 진단 → 제안)</h4>
+      <div class="tmpl"><b>① 상황 질문</b> (파는 게 아니라 듣기)<br>"지금 어떤 상태예요? 언제부터 그러셨어요? 사진 한 장 주실 수 있어요?"</div>
+      <div class="tmpl"><b>② 진단 한 줄</b> (전문가로 서기)<br>"아, 그건 보통 ○○ 때문이에요. ○○부터 확인해야 합니다." → 이 순간 손님은 '이 사람 안다'고 느낍니다.</div>
+      <div class="tmpl"><b>③ 제안 연결</b> (5번 문구로)<br>"그래서 이렇게 하면 ○○까지 갑니다. ○개월 보증 포함이고요."</div>
+      <p style="margin-top:12px">마무리는 압박 대신 한 마디: <b>"편하게 보시고 연락 주세요."</b> 밀면 도망가고, 열어두면 돌아옵니다.</p>
+      <div class="kcta">상담이 자꾸 가격으로만 흘러가면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 상황을 남겨주세요.</div>
+    </div>
+  </details>
+
+  <!-- 7 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">7</div>
+      <div class="ktit"><b>후기 자연스럽게 받는 멘트 템플릿</b><small>후기는 다음 손님의 신뢰가 된다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/07_후기멘트템플릿.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 후기는 '운'이 아니라 '타이밍과 한 마디'라서요. 만족이 가장 큰 그 순간에 부탁해야 받습니다(시간 지나면 안 해줍니다).</div>
+      <h4>이 타이밍에, 이 멘트로</h4>
+      <div class="tmpl"><b>끝난 그 자리에서</b><br>"오늘 작업 마음에 드셨으면, 다음 분들이 참고하게 한 줄만 남겨주실 수 있을까요? 큰 힘이 됩니다."</div>
+      <div class="tmpl"><b>부담 덜어주기</b><br>"길게 안 쓰셔도 돼요. '○○ 작업 깔끔하게 됐어요' 한 줄이면 충분합니다."</div>
+      <div class="tmpl"><b>링크로 쉽게</b><br>"여기 누르시면 바로 쓰실 수 있어요 👉 (플레이스/후기 링크)" — 손님이 찾게 하지 말고 길을 떠먹여 주세요.</div>
+      <div class="kcta">후기 요청이 어색하면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 업종 남기면 자연스러운 멘트 드립니다.</div>
+    </div>
+  </details>
+
+  <!-- 8 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">8</div>
+      <div class="ktit"><b>단골 만드는 사후관리 메시지 4종</b><small>가장 싼 손님은 '이미 만족한 손님'이다</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/08_사후관리메시지4종.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 매번 맨바닥에서 새 손님 찾는 게 제일 비쌉니다. 한 번 온 손님이 다시·또 부르게 하는 게 진짜 시스템 소득이에요.</div>
+      <h4>이 4개만 보내도 단골이 돕니다</h4>
+      <div class="tmpl"><b>① 마무리 한마디</b> (끝내고 바로)<br>"오늘 수고하셨어요. 혹시 나중에 ○○ 생기면 편히 연락 주세요."</div>
+      <div class="tmpl"><b>② 사후 안부</b> (2~4주 뒤)<br>"지난번 작업한 곳, 그 후로 괜찮으세요?" → 손님은 이걸 <b>오래 기억</b>합니다.</div>
+      <div class="tmpl"><b>③ 계절·시즌 알림</b><br>"장마 전에 점검 한 번 해두면 좋아요. 필요하시면 편히 부르세요."</div>
+      <div class="tmpl"><b>④ 소개 부탁</b> (만족 확인 후)<br>"주변에 비슷한 일로 곤란한 분 계시면 소개해 주세요. 똑같이 정직하게 해드릴게요."</div>
+      <div class="tmpl">단골 명단은 거창할 것 없습니다. <b>[이름·작업·날짜·다음 챙길 것]</b> 한 줄이면 됩니다.</div>
+      <div class="kcta">→ <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>.</div>
+    </div>
+  </details>
+
+  <!-- 9 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">9</div>
+      <div class="ktit"><b>거절 못하는 제안 4요소 워크시트</b><small>싸게 말고, 안심되게</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/09_제안4요소워크시트.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — "○○ 작업 얼마"만 내놓으면 손님은 가격만 비교합니다. 제안을 바꾸면 <b>비교 대상에서 빠져나옵니다.</b></div>
+      <h4>내 대표 작업 1개로 채워보기</h4>
+      <ul class="check">
+        <li><b>결과</b> — 손님이 얻는 끝 그림 (예: "곰팡이 재발 없는 벽")</li>
+        <li><b>쉽고 빠르게</b> — 손님이 힘 안 들이게 (예: "가구 이동까지 포함")</li>
+        <li><b>불안 제거</b> — 약속 (예: "시공 후 ○개월 하자 보증")</li>
+        <li><b>증거</b> — 전·후 사진/후기 (말이 아니라 보여주기)</li>
+      </ul>
+      <h4>한 문단으로 합치면</h4>
+      <div class="fill"><b>"〔손님 상황〕이라면, 〔결과〕까지 〔이렇게 편하게〕 끝냅니다. 〔불안 제거 약속〕, 〔증거〕로 보여드립니다."</b></div>
+      <div class="tmpl">과장·가짜 보장은 금물입니다(거짓 0). 진짜 지킬 수 있는 것만 약속하세요 — 그게 오래 가는 신뢰입니다.</div>
+      <div class="kcta">내 작업으로 제안이 안 잡히면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에서 같이 만들어요.</div>
+    </div>
+  </details>
+
+  <!-- 10 -->
+  <details class="kit">
+    <summary>
+      <div class="knum">10</div>
+      <div class="ktit"><b>검색되는 기술자 프로필 셋업 체크리스트</b><small>채널 하나부터 제대로</small></div>
+      <div class="kchev"></div>
+    </summary>
+    <div class="kbody">
+      <div class="pdfget"><a href="pdf/10_프로필셋업.pdf" target="_blank" rel="noopener">📄 이 자료 PDF로 받기</a></div>
+      <div class="why">왜 드리냐면 — 다 깔고 다 방치하면 전부 0입니다. <b>손님이 진짜 검색하는 채널 딱 하나</b>를 제대로 세팅하는 게 먼저예요.</div>
+      <h4>채널 하나, 이렇게 세팅</h4>
+      <ul class="check">
+        <li>내 손님이 실제 검색하는 채널을 <b>하나</b> 정했나 (지역·수리=플레이스/블로그, 비주얼=인스타)</li>
+        <li>상호/프로필에 <b>2번 포지셔닝 한 줄</b>을 그대로 넣었나</li>
+        <li>지역명을 명시했나 (예: "○○동 도배")</li>
+        <li>대표 사진이 현장/결과 중심인가</li>
+        <li>연락 수단이 한눈에 보이나 (어떻게 부르는지)</li>
+        <li>4번 '현장 3컷' 글을 그 채널에 꾸준히 쌓고 있나</li>
+        <li>받은 문의·댓글에 빠르게 답하나</li>
+      </ul>
+      <div class="tmpl">비결은 화려함이 아니라 <b>꾸준함 + 검색어 + 증거</b>입니다. 하나를 끝까지 파면, 그 채널이 알아서 손님을 물어옵니다.</div>
+      <div class="kcta">어떤 채널부터 팔지 모르겠으면 → <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담'</a>에 업종+지역 남겨주세요.</div>
+    </div>
+  </details>
+
+</main>
+
+<section class="end">
+  <h2>여기까지 따라 하면,<br>당신은 이미 '검색되는 기술자'의 입구에 서 있습니다.</h2>
+  <p>혼자 가도 됩니다. 그래도 막히는 한 곳이 있으면, 그 한 곳만 같이 풀어요.<br>업종+지역 한 줄이면, 당신 상황에 맞는 '다음 한 걸음'을 짚어드립니다.</p>
+  <a class="btn btn-gold" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener">💬 오픈카톡으로 한 줄 물어보기</a>
+  <a class="btn btn-ghost" href="https://geekus.kr/barunworks" target="_blank" rel="noopener">긱어스 '고민 상담' · 무료강의</a>
+</section>
+
+<footer>
+  <b>바른웍스</b> · 기술자 브랜드 메이커 — 정직한 기술이 이기는 시장을 만듭니다.<br>
+  무료 자료 10종 · 거짓 0 · 출처가 아니라 '실제 통한 것'만 담았습니다.
+</footer>
+
+</body>
+</html>

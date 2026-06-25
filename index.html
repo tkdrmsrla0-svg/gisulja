@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>기술자 브랜드 메이커 · 바른웍스 — 정직한 기술이 이기는 시장을 만듭니다</title>
+<meta name="description" content="기술자 브랜드 메이커 바른웍스. 정직한 1인 기술자를 검색되고 신뢰받는 브랜드로. 광고가 아니라 신뢰로, 손님이 스스로 찾아오게.">
+<!-- 카톡/오픈그래프 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바른웍스">
+<meta property="og:title" content="기술자 브랜드 메이커 · 바른웍스">
+<meta property="og:description" content="정직한 기술이 이기는 시장을 만듭니다. 1인 기술자를 검색되고 신뢰받는 브랜드로.">
+<meta property="og:image" content="https://tkdrmsrla0-svg.github.io/gisulja/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tkdrmsrla0-svg.github.io/gisulja/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기술자 브랜드 메이커 · 바른웍스">
+<meta name="twitter:description" content="정직한 기술이 이기는 시장을 만듭니다.">
+<meta name="twitter:image" content="https://tkdrmsrla0-svg.github.io/gisulja/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1c2e3c;
+    --gold:#b4965a;
+    --gold-soft:#c9af7e;
+    --cream:#fcfbf8;
+    --green:#285a46;
+    --ink:#212121;
+    --line:rgba(28,46,60,.12);
+    --shadow:0 18px 50px rgba(28,46,60,.10);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Nanum Myeongjo","HanBatang","Batang",serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  .sans{font-family:-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  h1,h2,h3{font-weight:800;line-height:1.28;letter-spacing:-.01em}
+  .eyebrow{
+    font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;
+    font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:18px;
+  }
+  .btn{
+    display:inline-block;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;
+    font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:none;
+    padding:16px 30px;border-radius:50px;letter-spacing:.01em;
+    transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,background-color .25s ease,border-color .25s ease;
+    will-change:transform;
+  }
+  .btn:active{transform:translateY(0) scale(.98)}
+  .btn:focus-visible{outline:3px solid var(--gold-soft);outline-offset:3px}
+  .btn-gold{background:var(--gold);color:#fff;box-shadow:0 10px 24px rgba(180,150,90,.35)}
+  .btn-gold:hover{background:#a3854a;transform:translateY(-3px);box-shadow:0 18px 34px rgba(180,150,90,.45)}
+  .btn-ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(252,251,248,.55)}
+  .btn-ghost:hover{background:rgba(252,251,248,.12);border-color:var(--cream);transform:translateY(-3px)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:#15232e;transform:translateY(-3px);box-shadow:0 14px 28px rgba(28,46,60,.28)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(252,251,248,.82);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
+  nav.scrolled{background:rgba(252,251,248,.96);border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(28,46,60,.07)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-weight:800;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+  .logo span{color:var(--gold)}
+  .navlinks{display:flex;align-items:center;gap:30px;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;font-size:15px;font-weight:600}
+  .navlinks a{color:var(--navy);text-decoration:none;opacity:.85;transition:.2s}
+  .navlinks a:hover{opacity:1;color:var(--gold)}
+  .navlinks a.nav-cta{background:var(--navy);color:#fff;padding:9px 18px;border-radius:50px;opacity:1}
+  .navlinks a.nav-cta:hover{background:var(--gold);color:#fff}
+
+  /* HERO */
+  .hero{background:linear-gradient(160deg,#1c2e3c 0%,#23394a 55%,#1c2e3c 100%);color:var(--cream);text-align:center;position:relative;overflow:hidden;padding:clamp(88px,13vw,140px) 0 clamp(84px,12vw,128px)}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(180,150,90,.18),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero .eyebrow{color:var(--gold-soft);margin-bottom:22px}
+  .hero h1{font-size:clamp(29px,5.2vw,54px);line-height:1.32;margin-bottom:26px}
+  .hero h1 .hl{color:var(--gold-soft)}
+  .hero p.sub{font-size:clamp(16px,2.1vw,20px);max-width:680px;margin:0 auto 40px;opacity:.92;line-height:1.8}
+  .hero .ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+  /* PROBLEM */
+  .lead{font-size:clamp(26px,3.6vw,38px);color:var(--navy);text-align:center;max-width:760px;margin:0 auto 14px}
+  .lead .accent{color:var(--gold)}
+  .subhead-c{text-align:center;color:#5b6770;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;font-size:16px;max-width:620px;margin:0 auto 56px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 26px;box-shadow:var(--shadow);transition:.25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(28,46,60,.14)}
+  .card .num{font-size:14px;font-weight:800;color:var(--gold);font-family:-apple-system,sans-serif;letter-spacing:.1em}
+  .card h3{font-size:20px;color:var(--navy);margin:10px 0 10px}
+  .card p{font-size:15px;color:#54606a;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.7}
+
+  /* PRINCIPLE */
+  .principle{background:var(--navy);color:var(--cream);text-align:center}
+  .principle .eyebrow{color:var(--gold-soft)}
+  .principle h2{font-size:clamp(26px,4vw,40px);margin-bottom:14px}
+  .formula{display:flex;align-items:stretch;justify-content:center;gap:14px;flex-wrap:wrap;margin:46px auto 30px;max-width:900px}
+  .fbox{background:rgba(252,251,248,.06);border:1px solid rgba(252,251,248,.16);border-radius:16px;padding:28px 22px;flex:1;min-width:150px}
+  .fbox .ftag{font-family:-apple-system,sans-serif;font-size:12px;letter-spacing:.18em;color:var(--gold-soft);font-weight:700;text-transform:uppercase}
+  .fbox .fval{font-size:24px;font-weight:800;margin:8px 0 6px;color:#fff}
+  .fbox .fdesc{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:13px;opacity:.82;line-height:1.55}
+  .fbox.result{background:var(--gold);border-color:var(--gold)}
+  .fbox.result .ftag,.fbox.result .fdesc{color:#2a2418;opacity:.95}
+  .fbox.result .fval{color:#1c1407}
+  .op{display:flex;align-items:center;font-size:34px;font-weight:800;color:var(--gold-soft);font-family:-apple-system,sans-serif}
+  .zero-note{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:17px;color:#fff;opacity:.9;margin-top:6px}
+  .zero-note b{color:var(--gold-soft)}
+
+  /* SYSTEM */
+  .system{background:var(--cream)}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:54px}
+  .sys-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .sys-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--green)}
+  .sys-card .sn{font-family:-apple-system,sans-serif;font-weight:800;font-size:13px;color:var(--green);letter-spacing:.12em}
+  .sys-card h3{font-size:22px;color:var(--navy);margin:8px 0 10px}
+  .sys-card p{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:15px;color:#54606a;line-height:1.72}
+
+  /* WHY NOW */
+  .whynow{background:#16242f;color:var(--cream)}
+  .whynow .eyebrow{color:var(--gold-soft)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .why-block{border:1px solid rgba(252,251,248,.14);border-radius:16px;padding:32px 26px;background:rgba(252,251,248,.04)}
+  .why-block .wn{font-size:34px;font-weight:800;color:var(--gold-soft);font-family:-apple-system,sans-serif}
+  .why-block h3{font-size:19px;margin:10px 0 10px;color:#fff}
+  .why-block p{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14.5px;opacity:.85;line-height:1.7}
+
+  /* FREE VALUE */
+  .free{background:var(--cream)}
+  .free .lead{margin-bottom:14px}
+  .free-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+  .free-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 28px;text-align:center;box-shadow:var(--shadow);transition:.25s}
+  .free-card:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(28,46,60,.14)}
+  .free-card .badge{display:inline-block;font-family:-apple-system,sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--green);padding:5px 14px;border-radius:50px;margin-bottom:16px}
+  .free-card h3{font-size:21px;color:var(--navy);margin-bottom:10px}
+  .free-card p{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14.5px;color:#54606a;line-height:1.7;margin-bottom:22px}
+  .free-card .btn{padding:13px 26px;font-size:15px}
+  .dist-badge{display:inline-block;font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--green);background:rgba(40,90,70,.09);border:1px solid rgba(40,90,70,.22);padding:11px 24px;border-radius:50px}
+
+  /* PRICING */
+  .pricing{background:var(--navy);color:var(--cream);text-align:center}
+  .pricing .eyebrow{color:var(--gold-soft)}
+  .pricing h2{font-size:clamp(24px,3.6vw,36px);margin-bottom:16px}
+  .pricing .pquote{font-size:19px;font-family:-apple-system,"Malgun Gothic",sans-serif;opacity:.92;max-width:640px;margin:0 auto 40px;line-height:1.7}
+  .pricing .pquote b{color:var(--gold-soft)}
+  .plan-card{background:rgba(252,251,248,.06);border:1px solid rgba(252,251,248,.18);border-radius:20px;padding:44px 36px;max-width:520px;margin:0 auto}
+  .plan-card .ptitle{font-size:24px;font-weight:800;color:#fff;margin-bottom:8px}
+  .placeholder{display:inline-block;font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14px;font-weight:700;color:var(--navy);background:var(--gold-soft);padding:8px 18px;border-radius:8px;margin:14px 0 6px;letter-spacing:.01em}
+  .plan-card ul{list-style:none;text-align:left;font-family:-apple-system,"Malgun Gothic",sans-serif;margin:24px 0 28px;font-size:15px}
+  .plan-card ul li{padding:9px 0;border-bottom:1px solid rgba(252,251,248,.1);opacity:.92}
+  .plan-card ul li::before{content:"✓ ";color:var(--gold-soft);font-weight:800}
+
+  /* FOUNDER */
+  .founder{background:var(--cream)}
+  .founder-inner{max-width:780px;margin:0 auto;text-align:center}
+  .founder p.mission{font-size:19px;color:var(--ink);line-height:1.9;margin-bottom:26px}
+  .founder .placeholder{color:#3a2f17;background:#ecd9b4}
+  .founder .slogan{font-size:clamp(26px,4vw,40px);font-weight:800;color:var(--navy);margin-top:36px;line-height:1.4}
+  .founder .slogan .g{color:var(--gold)}
+
+  /* DIFFERENTIATOR BANNER */
+  .diff{background:var(--green);color:var(--cream);text-align:center;padding:70px 0}
+  .diff h2{font-size:clamp(24px,3.6vw,38px);line-height:1.4}
+  .diff h2 .y{color:#f2e2bc}
+  .diff p{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:16px;opacity:.9;margin-top:18px;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+  /* FOOTER */
+  footer{background:#13202a;color:var(--cream);text-align:center;padding:84px 0 48px}
+  footer .eyebrow{color:var(--gold-soft)}
+  footer h2{font-size:clamp(26px,4vw,40px);margin-bottom:16px}
+  footer p.fsub{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:16px;opacity:.85;margin-bottom:34px}
+  footer .ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:50px}
+  footer .contact{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14px;opacity:.7;border-top:1px solid rgba(252,251,248,.12);padding-top:30px}
+  footer .contact .placeholder{background:rgba(252,251,248,.14);color:var(--cream)}
+  footer .flogo{font-weight:800;font-size:20px;margin-bottom:8px;letter-spacing:-.02em}
+  footer .flogo span{color:var(--gold-soft)}
+  footer .fmission{font-family:"Nanum Myeongjo",serif;font-size:15px;color:var(--gold-soft);opacity:.95;margin-bottom:6px;letter-spacing:.01em}
+
+  @media(max-width:880px){
+    section{padding:72px 0}
+    .grid4{grid-template-columns:repeat(2,1fr)}
+    .grid2{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .free-grid{grid-template-columns:1fr}
+    .navlinks{gap:16px;font-size:13px}
+    .navlinks a:not(.nav-cta){display:none}
+    .formula{gap:10px}
+    .op{font-size:24px}
+    .fbox{min-width:120px;padding:20px 14px}
+  }
+  @media(max-width:520px){
+    section{padding:60px 0}
+    .wrap{padding:0 20px}
+    .grid4{grid-template-columns:1fr}
+    .grid4,.grid2,.grid3,.free-grid{gap:16px}
+    .subhead-c{margin-bottom:40px}
+    .hero .ctas{flex-direction:column}
+    .hero .ctas .btn,footer .ctas .btn{width:100%}
+    footer .ctas{flex-direction:column}
+    /* 곱셈 비주얼: 세로 스택 + 연산자 회전 */
+    .formula{flex-direction:column;align-items:stretch;gap:8px;margin:34px auto 26px;max-width:340px}
+    .fbox{width:100%;min-width:0}
+    .op{justify-content:center;font-size:26px;line-height:1}
+    .card,.sys-card,.free-card,.why-block,.plan-card{padding:26px 22px}
+    .plan-card{padding:34px 24px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. NAV -->
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">바른<span>웍스</span></a>
+    <div class="navlinks">
+      <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener">무료진단</a>
+      <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">무료강의</a>
+      <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener" class="nav-cta">상담</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 2. HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">바른웍스 &middot; 기술자 브랜드 메이커</p>
+    <h1>가장 기술이 뛰어난 사람이,<br><span class="hl">가장 가난한 시장</span>입니다.<br>우리는 그 순서를 뒤집습니다.</h1>
+    <p class="sub">정직한 1인 기술자를 검색되고 신뢰받는 브랜드로.<br>광고가 아니라 신뢰로, 손님이 스스로 찾아오게.</p>
+    <div class="ctas">
+      <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener" class="btn btn-gold">2분 무료 진단</a>
+      <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener" class="btn btn-ghost">무료강의 보기</a>
+    </div>
+  </div>
+</header>
+
+<!-- 3. PROBLEM -->
+<section class="problem">
+  <div class="wrap">
+    <h2 class="lead">실력으로 지지 않습니다.<br>'<span class="accent">안 보여서</span>' 집니다.</h2>
+    <p class="subhead-c sans">기술은 최고인데 시장에선 가장 약자입니다. 이유는 실력이 아니라, 보이지 않는 구조 때문입니다.</p>
+    <div class="grid4">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>후려치기</h3>
+        <p>검색에 안 떠서 비교 대상이 못 됩니다. 남는 건 가격경쟁뿐, 정직한 견적이 늘 진다.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>매번 처음</h3>
+        <p>끝나면 관계도 끝. 단골도 소개도 쌓이는 루프가 없어 매번 0에서 다시 시작합니다.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>불신 비용</h3>
+        <p>정보비대칭 속에서 바가지가 표준이 됩니다. 정직한 사람일수록 의심부터 받습니다.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h3>고립</h3>
+        <p>혼자라 마케팅 시스템이 없습니다. 일하느라 알릴 시간이 없고, 알릴 줄도 모릅니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 제1원리 -->
+<section class="principle">
+  <div class="wrap">
+    <p class="eyebrow">제1원리</p>
+    <h2>돈 = 실력 &times; 노출 &times; 신뢰</h2>
+    <p class="sans" style="opacity:.85;max-width:600px;margin:0 auto;font-size:16px">덧셈이 아니라 곱셈입니다. 정직한 기술자가 지는 진짜 이유가 여기 있습니다.</p>
+    <div class="formula">
+      <div class="fbox">
+        <div class="ftag">실력</div>
+        <div class="fval">기본값</div>
+        <div class="fdesc">이미 가지고 있습니다.</div>
+      </div>
+      <div class="op">&times;</div>
+      <div class="fbox">
+        <div class="ftag">노출</div>
+        <div class="fval">보이게</div>
+        <div class="fdesc">검색되어야 존재합니다.</div>
+      </div>
+      <div class="op">&times;</div>
+      <div class="fbox">
+        <div class="ftag">신뢰</div>
+        <div class="fval">믿을 이유</div>
+        <div class="fdesc">선택할 근거를 줍니다.</div>
+      </div>
+      <div class="op">=</div>
+      <div class="fbox result">
+        <div class="ftag">결과</div>
+        <div class="fval">돈</div>
+        <div class="fdesc">셋이 곱해진 만큼.</div>
+      </div>
+    </div>
+    <p class="zero-note">하나라도 <b>0</b>이면, 결과도 <b>0</b>입니다.</p>
+  </div>
+</section>
+
+<!-- 5. 시스템 4가지 -->
+<section class="system">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">바른웍스가 돌리는 시스템</p>
+    <h2 class="lead">0이던 칸을, 우리가 채웁니다.</h2>
+    <div class="grid2">
+      <div class="sys-card">
+        <div class="sn">SYSTEM 01</div>
+        <h3>검색되는 브랜드화</h3>
+        <p>'다 한다'가 아니라 'OO 전문'으로 좁힙니다. 지명검색이 되는 사람으로 포지셔닝해 노출을 만듭니다.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sn">SYSTEM 02</div>
+        <h3>신뢰 콘텐츠 자동화</h3>
+        <p>시공 1건 = 콘텐츠 1건. AI 기반 무인발행으로, 일하는 동안 신뢰 자산이 자동으로 쌓입니다.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sn">SYSTEM 03</div>
+        <h3>후기·단골 인피니티 퍼널</h3>
+        <p>후기 모먼트를 설계해 한 번 온 손님이 단골과 소개로 이어지는, 끊기지 않는 순환을 만듭니다.</p>
+      </div>
+      <div class="sys-card">
+        <div class="sn">SYSTEM 04</div>
+        <h3>마케팅 대행 + 전수</h3>
+        <p>같이, 빠르게, 책임지고 대신 돌려드리는 동시에 원리까지 전수합니다. 의존이 아니라 독립을 만듭니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. WHY NOW -->
+<section class="whynow">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">WHY NOW</p>
+    <h2 class="lead" style="color:var(--cream)">역사상 처음, 1인이 회사처럼<br>시스템을 가집니다.</h2>
+    <div class="grid3">
+      <div class="why-block">
+        <div class="wn">01</div>
+        <h3>AI &middot; 자동화</h3>
+        <p>혼자서도 회사 한 팀의 마케팅을 돌릴 수 있게 됐습니다. 도구가 처음으로 1인의 편에 섰습니다.</p>
+      </div>
+      <div class="why-block">
+        <div class="wn">02</div>
+        <h3>2026 알고리즘</h3>
+        <p>검색이 '광고'에서 '신뢰'로 이동 중입니다. 저장·공유·머문 시간을 쌓는 정직한 콘텐츠가 이깁니다.</p>
+      </div>
+      <div class="why-block">
+        <div class="wn">03</div>
+        <h3>구조적 수요</h3>
+        <p>믿고 맡길 사람을 찾는 수요는 늘 있습니다. 비어 있는 건 그들을 연결하는 신뢰의 길입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 무료 가치 -->
+<section class="free" id="free">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">무료로 다 드립니다</p>
+    <h2 class="lead">검색하면 누구나 알지만<br>아무도 안 하는 걸, 한 장에.</h2>
+    <p class="subhead-c sans">무료라고 아끼지 않습니다. 먼저 드리고, 신뢰를 증명합니다.</p>
+    <div class="free-grid">
+      <div class="free-card">
+        <span class="badge">진단</span>
+        <h3>2분 자가진단</h3>
+        <p>실력 &times; 노출 &times; 신뢰 — 지금 내 어느 칸이 0인지 2분 만에 확인합니다.</p>
+        <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener" class="btn btn-navy">진단 시작</a>
+      </div>
+      <div class="free-card">
+        <span class="badge">강의</span>
+        <h3>무료강의 (긱어스)</h3>
+        <p>검색되는 기술자가 되는 원리. 핵심만 추린 무료 강의를 바로 봅니다.</p>
+        <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener" class="btn btn-navy">강의 보기</a>
+      </div>
+      <div class="free-card">
+        <span class="badge">자료실</span>
+        <h3>무료 자료실 10종</h3>
+        <p>상위노출 체크리스트부터 포지셔닝·견적·후기·단골 템플릿까지. 무료만으로 혼자 되게, 한자리에.</p>
+        <a href="free-kit.html" class="btn btn-navy">바로 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.5 무료 전자책 -->
+<section style="background:#16242f;color:var(--cream);text-align:center;padding:72px 0">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center;color:var(--gold-soft)">무료 전자책</p>
+    <h2 class="lead" style="color:var(--cream);margin-bottom:14px">실력은 동네 1등인데,<br>왜 전화는 <span class="accent">남이 받을까</span></h2>
+    <p class="subhead-c sans" style="color:#c7d0d7;margin-bottom:34px">13년 현장을 지킨 기술자가 본 진실 &mdash; '정직한 기술이 이기는 시장' 이야기.<br>왜 실력 있는 기술자가 지는지, 그 순서를 어떻게 뒤집는지 담았습니다. (PDF, 무료)</p>
+    <a href="ebook-honest-tech.pdf" target="_blank" rel="noopener" class="btn btn-gold">📘 무료 전자책 받기</a>
+  </div>
+</section>
+
+<!-- 8. 멤버십 / 가격 -->
+<section class="pricing">
+  <div class="wrap">
+    <p class="eyebrow">멤버십</p>
+    <h2>무료는 다 드립니다.<br>유료는 '같이'를 팝니다.</h2>
+    <p class="pquote">유료는 <b>같이 &middot; 빠르게 &middot; 템플릿 &middot; 책임</b>을 팝니다. 혼자 6개월 걸릴 길을, 함께 한 달로 줄입니다.</p>
+    <div class="plan-card">
+      <div class="ptitle">바른웍스 멤버십</div>
+      <span class="placeholder">상담 후 맞춤 안내</span>
+      <ul>
+        <li>브랜드화 &middot; 콘텐츠 자동화 함께 세팅</li>
+        <li>검증된 템플릿으로 빠르게</li>
+        <li>결과까지 책임지는 동행</li>
+      </ul>
+      <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;text-align:center">상담 신청하기 (오픈카톡)</a>
+    </div>
+  </div>
+</section>
+
+<!-- 9. 창업자 / 미션 -->
+<section class="founder">
+  <div class="wrap">
+    <div class="founder-inner">
+      <p class="eyebrow" style="text-align:center">우리가 하는 일</p>
+      <p class="mission">바른웍스는 정직한 기술자의 편입니다. 가장 실력 있는 사람이 가장 가난한, 그 뒤집힌 순서를 바로잡기 위해 존재합니다. 기술자를 대신해 마케팅과 노출을 돌려주고, 그 원리까지 전수하는 기술자 브랜드 메이커입니다. 우리가 키우는 건 광고가 아니라, 손님이 스스로 찾아오게 만드는 '신뢰'입니다.</p>
+      <div class="slogan">정직한 기술이 이기는<br><span class="g">시장을 만듭니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. 차별화 배너 -->
+<section class="diff">
+  <div class="wrap">
+    <h2>남들은 트래픽을 팔지만,<br><span class="y">바른웍스는 브랜드를 키웁니다.</span></h2>
+    <p class="sans">대부분의 중개 방식은 리드와 최저가 경쟁에서 멈춥니다. 바른웍스는 기술자 본인을 '검색되는 브랜드'로 키웁니다 — 한 번 쓰고 끝나는 트래픽이 아니라, 이름을 찾아오는 지명수요로.</p>
+  </div>
+</section>
+
+<!-- 11. FOOTER -->
+<footer>
+  <div class="wrap">
+    <p class="eyebrow">지금, 순서를 뒤집으세요</p>
+    <h2>당신의 실력은 이미 충분합니다.<br>이제 '보이게' 만들 차례입니다.</h2>
+    <p class="fsub">2분이면 내 어느 칸이 0인지 알 수 있습니다.</p>
+    <div class="ctas">
+      <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener" class="btn btn-gold">2분 무료 진단</a>
+      <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener" class="btn btn-ghost">무료강의 보기</a>
+    </div>
+    <div class="contact">
+      <div class="flogo">바른<span>웍스</span></div>
+      <p class="fmission">정직한 기술이 이기는 시장을 만듭니다 &middot; BarunWorks</p>
+      <p style="margin-top:6px">The Network for Honest Builders &nbsp;|&nbsp; 비전 플랫폼 '믿고'</p>
+      <p class="channels" style="margin-top:16px;line-height:2.4">
+        <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener" style="color:#fff;background:rgba(180,150,90,.28);border:1px solid var(--gold-soft);border-radius:22px;padding:7px 16px;margin:3px;display:inline-block;text-decoration:none;font-weight:700">💬 오픈카톡 상담</a>
+        <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener" style="color:var(--gold-soft);margin:3px 9px;text-decoration:underline">무료강의·커뮤니티(긱어스)</a>
+        <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener" style="color:var(--gold-soft);margin:3px 9px;text-decoration:underline">2분 무료진단</a>
+        <a href="https://www.instagram.com/reset_nam" target="_blank" rel="noopener" style="color:var(--gold-soft);margin:3px 9px;text-decoration:underline">인스타그램</a>
+        <a href="https://www.threads.com/@reset_nam" target="_blank" rel="noopener" style="color:var(--gold-soft);margin:3px 9px;text-decoration:underline">쓰레드</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // 스크롤 시 nav 배경 강화 (sticky + 살짝 떠 보이게)
+  (function(){
+    var nav = document.querySelector('nav');
+    if(!nav){return;}
+    var onScroll = function(){
+      if(window.scrollY > 24){nav.classList.add('scrolled');}
+      else{nav.classList.remove('scrolled');}
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive:true});
+  })();
+
+  // 부드러운 등장 애니메이션 (외부 의존성 0)
+  (function(){
+    var els = document.querySelectorAll('.card,.sys-card,.why-block,.free-card,.plan-card,.fbox');
+    if(!('IntersectionObserver' in window)){return;}
+    els.forEach(function(el){el.style.opacity='0';el.style.transform='translateY(18px)';el.style.transition='opacity .6s ease, transform .6s ease';});
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';io.unobserve(e.target);}
+      });
+    },{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  })();
+</script>
+
+</body>
+</html>
