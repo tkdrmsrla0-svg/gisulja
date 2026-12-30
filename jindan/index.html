@@ -1322,13 +1322,23 @@ function renderResult(){
 
   lastSummary = buildSummary(d);
   $('#summaryBox').value = lastSummary;
+  autoSizeSummary();
   setHint('', '');
   return d;
 }
 
+function autoSizeSummary(){
+  var ta = $('#summaryBox');
+  if (!ta || resultEl.hidden) return;
+  ta.style.height = 'auto';
+  ta.style.height = Math.max(240, ta.scrollHeight + 6) + 'px';
+}
+window.addEventListener('resize', autoSizeSummary);
+
 function showResult(scroll){
   renderResult();
   introEl.hidden = true; formEl.hidden = true; resultEl.hidden = false;
+  autoSizeSummary();
   if (scroll !== false) scrollTopInstant();
   var rt = $('#resTitle');
   if (rt) { try { rt.focus({ preventScroll: true }); } catch (e) { try { rt.focus(); } catch (e2) {} } }
