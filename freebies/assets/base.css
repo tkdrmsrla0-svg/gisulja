@@ -166,7 +166,7 @@ h1.tool-title{
   flex:none;display:inline-flex;align-items:center;gap:6px;
   background:var(--cobalt-soft);color:var(--cobalt-deep);
   border:1px solid rgba(29,78,216,.18);border-radius:12px;cursor:pointer;
-  font-weight:800;font-size:.82rem;padding:9px 13px;min-height:40px;white-space:nowrap;
+  font-weight:800;font-size:.82rem;padding:9px 13px;min-height:42px;white-space:nowrap;
   transition:background .15s,border-color .15s;
 }
 .copy-btn:hover{background:#E0ECFF;border-color:rgba(29,78,216,.35)}
@@ -192,6 +192,10 @@ h1.tool-title{
 .result-item .result-box{background:#F8FAFD;border-color:var(--line);font-size:.94rem}
 .result-item .copy-btn{margin-left:auto}
 .result-item-head .copy-btn{margin-left:auto}
+
+/* 진행 바 */
+.bar{position:relative;height:12px;border-radius:999px;background:#E2E8F0;margin-top:14px;overflow:hidden}
+.bar-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#60A5FA 0%,#1D4ED8 100%);transition:width .3s ease}
 
 /* ---------- toast ---------- */
 .toast{
