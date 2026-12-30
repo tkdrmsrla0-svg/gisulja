@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>문의 부르는 전·후 시공 사진 3장 공식 | 바른웍스 무료 도구</title>
+<meta name="description" content="문제 현장·작업 중 핵심·마감 결과 3장을 같은 각도로 찍는 체크리스트와 파일명·캡션 1줄 생성기. 9칸 체크 자동 저장, A4 인쇄 대응.">
+<meta name="theme-color" content="#F6F8FC">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="바른웍스">
+<meta property="og:url" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/photo-guide.html">
+<meta property="og:title" content="문의 부르는 전·후 시공 사진 3장 공식 | 바른웍스 무료 도구">
+<meta property="og:description" content="문제 현장·작업 중 핵심·마감 결과 3장을 같은 각도로. 체크리스트와 파일명·캡션 1줄 생성기.">
+<meta property="og:image" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/assets/thumb_5.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="문의 부르는 전·후 시공 사진 3장 공식 | 바른웍스 무료 도구">
+<meta name="twitter:description" content="전·중·후 시공 사진 3장 체크리스트 + 파일명·캡션 생성기.">
+<meta name="twitter:image" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/assets/thumb_5.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231D4ED8'/%3E%3Cpath d='M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z' fill='%23fff'/%3E%3Ccircle cx='32' cy='9' r='4.4' fill='%23F2B24C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+.photo-progress{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.photo-progress .bar{flex:1;min-width:160px;margin-top:0}
+.photo-progress .txt{font-size:.86rem;font-weight:800;color:var(--cobalt-deep);white-space:nowrap}
+.step-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow-card);overflow:hidden}
+.step-card + .step-card{margin-top:14px}
+.step-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--cobalt)}
+.step-card.s2::before{background:var(--amber)}
+.step-card.s3::before{background:#22C55E}
+.step-head{display:flex;align-items:center;gap:12px}
+.step-no{flex:none;width:46px;height:46px;border-radius:14px;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;letter-spacing:-.02em}
+.step-card.s2 .step-no{background:var(--amber);color:var(--ink)}
+.step-card.s3 .step-no{background:#15803D}
+.step-head .st{min-width:0}
+.step-head h3{font-size:1.1rem;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.step-head p{font-size:.82rem;color:var(--muted);font-weight:600;margin-top:1px}
+.step-why{margin-top:12px;font-size:.86rem;color:var(--ink-2);background:var(--paper);border-radius:12px;padding:10px 12px;line-height:1.55}
+.step-why b{color:var(--cobalt-deep);font-weight:800}
+.step-checks{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.chk{position:relative;display:flex;align-items:flex-start;gap:11px;background:#FBFCFE;border:1px solid var(--line);border-radius:14px;padding:12px 13px;cursor:pointer;transition:border-color .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.chk:hover{border-color:rgba(29,78,216,.28)}
+.chk input{position:absolute;opacity:0;pointer-events:none}
+.chk .box{flex:none;width:24px;height:24px;border-radius:8px;border:2px solid #94A3B8;background:#fff;display:grid;place-items:center;transition:all .15s;margin-top:1px}
+.chk .box svg{width:14px;height:14px;opacity:0;transform:scale(.6);transition:all .15s}
+.chk .ct{flex:1;min-width:0;font-size:.95rem;font-weight:700;letter-spacing:-.02em;line-height:1.5;color:var(--ink)}
+.chk input:checked ~ .box{background:var(--cobalt);border-color:var(--cobalt)}
+.chk input:checked ~ .box svg{opacity:1;transform:scale(1)}
+.chk:has(input:checked){background:#F5F9FF;border-color:rgba(29,78,216,.22)}
+.chk input:focus-visible ~ .box{outline:3px solid var(--cobalt);outline-offset:2px}
+
+.gen-row{display:flex;align-items:flex-start;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px}
+.gen-row + .gen-row{margin-top:9px}
+.gen-badge{flex:none;width:34px;height:34px;border-radius:10px;background:var(--cobalt-soft);color:var(--cobalt-deep);display:grid;place-items:center;font-weight:800;font-size:.82rem}
+.gen-body{flex:1;min-width:0}
+.gen-body .fname{font-size:.86rem;font-weight:800;color:var(--ink);letter-spacing:-.01em;word-break:break-all;line-height:1.45}
+.gen-body .cap{margin-top:5px;font-size:.86rem;color:var(--ink-2);line-height:1.5;overflow-wrap:anywhere}
+.gen-body .lbl{font-size:.68rem;font-weight:800;color:var(--muted);letter-spacing:.04em;display:block}
+.gen-actions{display:flex;flex-direction:column;gap:6px;flex:none}
+@media (max-width:520px){
+  .gen-row{flex-wrap:wrap}
+  .gen-body{flex-basis:calc(100% - 46px)}
+  .gen-actions{flex-direction:row;margin-left:44px;width:100%}
+  .gen-actions .copy-btn{flex:1;justify-content:center}
+}
+.print-head{display:none}
+.print-foot{display:none}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:11pt}
+  .print-head{display:block;margin-bottom:10px}
+  .print-head strong{font-size:16pt;font-weight:800}
+  .print-head span{display:block;font-size:9pt;color:#475569}
+  .tool-head{padding:0 0 6px}
+  .tool-head .eyebrow,.tool-lede{display:none}
+  h1.tool-title{font-size:18pt;margin-top:0}
+  .step-card{box-shadow:none;border:1px solid #CBD5E1;break-inside:avoid;page-break-inside:avoid;padding:14px 16px;margin-top:8px}
+  .step-no{width:32px;height:32px;font-size:12pt;border-radius:9px}
+  .chk{background:#fff;border-color:#CBD5E1;padding:7px 10px}
+  .chk .box{width:18px;height:18px;border-radius:5px}
+  .step-card::before{width:4px}
+  .print-foot{display:block;margin-top:10px;font-size:8.5pt;color:#64748B;border-top:1px solid #CBD5E1;padding-top:6px}
+  .panel{break-inside:auto}
+  #photoGenPanel{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="backlink" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>무료 자료 전체 보기</a>
+    <a class="topbar-brand" href="./" aria-label="바른웍스 무료 도구">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#1D4ED8"/><path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#fff"/><circle cx="32" cy="9" r="4.4" fill="#F2B24C"/></svg>
+      <span>바른웍스</span>
+    </a>
+    <a class="topbar-kakao" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer">오픈채팅 →</a>
+  </div>
+</header>
+
+<main class="wrap-narrow">
+  <div class="print-head">
+    <strong>바른웍스 무료 도구 · 문의 부르는 전·후 시공 사진 3장 공식</strong>
+    <span>인쇄일: <span id="printDate"></span> · 현장에서 체크하며 찍으세요</span>
+  </div>
+
+  <section class="tool-head">
+    <span class="eyebrow"><span class="dot"></span>TOOL 05 · 시공 사진 3장</span>
+    <h1 class="tool-title">문의 부르는 전·후 시공 사진 3장 공식</h1>
+    <p class="tool-lede">사진은 많이 찍는 것보다 <strong>같은 순서, 같은 각도</strong>로 세 장을 갖추는 게 중요합니다. <strong>1번 문제 현장 → 2번 작업 중 핵심 → 3번 마감·깔끔한 결과.</strong> 현장에서 9칸을 체크하고, 파일명과 캡션 1줄을 뽑아 바로 올리세요.</p>
+  </section>
+
+  <section class="panel mt-16" aria-label="사진 준비 진행" data-no-print>
+    <div class="row-between">
+      <div class="panel-head" style="margin-bottom:0"><h2>현장 준비율</h2><span class="sub">체크는 이 기기에 자동 저장</span></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="copy-btn" id="printBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="14" width="12" height="7"/><path d="M6 18H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-3"/></svg>
+          <span>A4로 인쇄</span>
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" id="resetChecks">체크 초기화</button>
+      </div>
+    </div>
+    <div class="photo-progress">
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" aria-label="사진 준비율" id="photoBar"><div class="bar-fill" id="photoBarFill"></div></div>
+      <span class="txt" id="photoTxt">9칸 중 0칸 완료</span>
+    </div>
+  </section>
+
+  <section aria-label="3장 공식 체크리스트" id="stepCards" class="mt-16"></section>
+
+  <section class="panel" id="photoGenPanel" aria-labelledby="genTitle">
+    <div class="panel-head"><h2 id="genTitle">파일명 · 캡션 1줄 생성기</h2><span class="sub">3장 세트가 같은 규칙으로 정리됩니다</span></div>
+    <div class="grid-2">
+      <label class="field"><span class="lbl">지역·동 <em style="font-style:normal;color:#DC2626" aria-hidden="true">*</em></span>
+        <input type="text" id="gRegion" placeholder="예) 김포 풍무동" maxlength="24">
+      </label>
+      <label class="field"><span class="lbl">시공명 <em style="font-style:normal;color:#DC2626" aria-hidden="true">*</em></span>
+        <input type="text" id="gJob" placeholder="예) 누전수리" maxlength="24">
+      </label>
+    </div>
+    <div class="grid-2">
+      <label class="field"><span class="lbl">1번에 담을 문제 <span class="opt">(선택)</span></span>
+        <input type="text" id="gProblem" placeholder="예) 20년 된 분전반 누전 차단기 고장" maxlength="60">
+      </label>
+      <label class="field"><span class="lbl">2·3번에 담을 해결 <span class="opt">(선택)</span></span>
+        <input type="text" id="gSolve" placeholder="예) 차단기 2구 교체와 결선 정리" maxlength="60">
+      </label>
+    </div>
+    <label class="field" style="max-width:240px"><span class="lbl">촬영 날짜</span>
+      <input type="date" id="gDate">
+    </label>
+    <p class="hint" id="genHint" hidden>지역·동과 시공명을 입력하면 파일명 3개와 캡션 3줄이 완성됩니다.</p>
+    <div class="row-between" style="margin-top:16px">
+      <span class="panel-head" style="margin-bottom:0"><h2 style="font-size:1rem">3장 세트 미리보기</h2></span>
+      <button type="button" class="copy-btn" id="copyAllGen" data-label="파일명·캡션 전체 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        <span>파일명·캡션 전체 복사</span>
+      </button>
+    </div>
+    <div id="genOut" class="mt-12" aria-live="polite"></div>
+  </section>
+
+  <section class="page-cta" aria-labelledby="ctaTitle">
+    <h2 id="ctaTitle">사진 3장을 올렸다면, 플레이스 세팅도 점검해 보세요</h2>
+    <p>45초 채널 진단으로 우리 가게의 노출 구멍 3가지와 첫 주 실행 순서를 확인하고, 오픈채팅방에서 매주 새 무료 자료를 받으세요.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="../jindan/"><span>45초 채널 진단 받기</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn btn-amber" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer"><span>오픈채팅방 참여하기</span></a>
+      <a class="btn btn-ghost" href="./">다른 무료 도구 보기</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="site-foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F2B24C"/><path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#0F172A"/></svg>
+      <div><strong>바른웍스</strong><span>기술자의 브랜드를 만들어 주는 마케팅 프로</span></div>
+    </div>
+    <nav class="foot-links" aria-label="바로가기">
+      <a href="./">무료 도구 5종</a>
+      <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer">오픈채팅</a>
+      <a href="../jindan/">45초 채널 진단</a>
+      <a href="../landing/">바른웍스 메인</a>
+    </nav>
+    <p class="foot-note">© 2026 바른웍스 · 문의 부르는 전·후 시공 사진 3장 공식</p>
+  </div>
+</footer>
+<div class="print-foot">바른웍스 무료 도구 5종 · tkdrmsrla0-svg.github.io/gisulja/freebies/ · 문의 부르는 전·후 시공 사진 3장 공식</div>
+
+<script src="assets/base.js"></script>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'bw_photo_guide_v1';
+  var GKEY = 'bw_photo_gen_v1';
+  var $ = function (id) { return document.getElementById(id); };
+
+  var STEPS = [
+    { key: 's1', no: '1', cls: 's1', title: '문제 현장', sub: '손님이 "우리 집도 저런가?" 하고 멈추는 첫 장',
+      why: '<b>왜:</b> 손님은 사진만 보고 <b>내 집에도 같은 문제인지</b> 판단합니다. 문제 부위가 한눈에 보여야 합니다.',
+      items: [
+        { id: 'p1a', t: '문제 부위를 정면에서 프레임 가득 가깝게 찍었다' },
+        { id: 'p1b', t: '방 전체가 보이는 넓은 컷을 1장 함께 찍었다' },
+        { id: 'p1c', t: '조명(플래시)을 켜고 흔들리지 않게 찍었다' }
+      ] },
+    { key: 's2', no: '2', cls: 's2', title: '작업 중 핵심', sub: '"이 사람은 제대로 한다"는 근거가 되는 과정 컷',
+      why: '<b>왜:</b> 과정 사진은 기술력이 그대로 보이는 증거입니다. 결과만 있는 사진보다 설득력이 큽니다.',
+      items: [
+        { id: 'p2a', t: '손이 실제로 작업하는 순간을 찍었다' },
+        { id: 'p2b', t: '분전반·배선·배관 등 작업 과정이 보인다' },
+        { id: 'p2c', t: '공구와 자재가 함께 보이게 옆에서 45도로 찍었다' }
+      ] },
+    { key: 's3', no: '3', cls: 's3', title: '마감 · 깔끔한 결과', sub: '1번과 같은 각도로 찍어야 전·후 비교가 됩니다',
+      why: '<b>왜:</b> 같은 각도에서 찍은 전·후 한 쌍이 가장 강한 시공 사례가 됩니다.',
+      items: [
+        { id: 'p3a', t: '1번과 같은 각도로 다시 찍었다 (전·후 비교)' },
+        { id: 'p3b', t: '커버·마감재 클로즈업을 1장 함께 찍었다' },
+        { id: 'p3c', t: '공구·자재를 모두 치운 상태로 찍었다' }
+      ] }
+  ];
+  var ALL_IDS = [];
+  STEPS.forEach(function (s) { s.items.forEach(function (it) { ALL_IDS.push(it.id); }); });
+
+  var state = BW.load(KEY, {});
+  var cardsEl = $('stepCards');
+
+  function buildCards() {
+    var html = '';
+    STEPS.forEach(function (s) {
+      html += '<div class="step-card ' + s.cls + '">' +
+        '<div class="step-head"><span class="step-no">' + s.no + '</span><div class="st"><h3>' + s.title + '</h3><p>' + s.sub + '</p></div></div>' +
+        '<p class="step-why">' + s.why + '</p>' +
+        '<div class="step-checks">';
+      s.items.forEach(function (it) {
+        html += '<label class="chk" for="' + it.id + '"><input type="checkbox" id="' + it.id + '" data-id="' + it.id + '">' +
+          '<span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>' +
+          '<span class="ct">' + it.t + '</span></label>';
+      });
+      html += '</div></div>';
+    });
+    cardsEl.innerHTML = html;
+    cardsEl.querySelectorAll('input[type=checkbox]').forEach(function (cb) {
+      cb.checked = !!state[cb.dataset.id];
+      cb.addEventListener('change', function () {
+        if (cb.checked) state[cb.dataset.id] = true; else delete state[cb.dataset.id];
+        BW.save(KEY, state);
+        renderProgress();
+      });
+    });
+  }
+
+  function renderProgress() {
+    var n = ALL_IDS.filter(function (id) { return state[id]; }).length;
+    $('photoTxt').textContent = '9칸 중 ' + n + '칸 완료';
+    $('photoBar').setAttribute('aria-valuenow', String(n));
+    $('photoBarFill').style.width = (n / 9 * 100) + '%';
+    $('photoBarFill').style.background = n === 9 ? 'linear-gradient(90deg,#34D399 0%,#15803D 100%)' : '';
+  }
+
+  /* ---------- 파일명·캡션 생성기 ---------- */
+  var gF = { gRegion: $('gRegion'), gJob: $('gJob'), gProblem: $('gProblem'), gSolve: $('gSolve'), gDate: $('gDate') };
+  var genOut = $('genOut');
+  var genHint = $('genHint');
+  var lastRows = [];
+
+  function todayStr() {
+    var d = new Date();
+    var y = d.getFullYear(), m = String(d.getMonth() + 1).padStart(2, '0'), dd = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + dd;
+  }
+  function compactDate(v) {
+    var digits = (v || '').replace(/[^0-9]/g, '');
+    if (digits.length >= 8) return digits.slice(0, 8);
+    return todayStr().replace(/-/g, '');
+  }
+  function safeToken(s) { return (s || '').trim().replace(/\s+/g, '-').replace(/[\\/:*?"<>|]/g, ''); }
+
+  function genRows() {
+    var region = gF.gRegion.value.trim();
+    var job = gF.gJob.value.trim();
+    var problem = gF.gProblem.value.trim();
+    var solve = gF.gSolve.value.trim();
+    if (!region || !job) {
+      genHint.hidden = false;
+      genOut.innerHTML = '<div class="result-empty">지역·동과 시공명을 입력하면<br>파일명 3개와 캡션 3줄이 여기에 완성됩니다.</div>';
+      lastRows = [];
+      return;
+    }
+    genHint.hidden = true;
+    var d = compactDate(gF.gDate.value);
+    var base = d + '_' + safeToken(region) + '_' + safeToken(job);
+    var solveTxt = solve || '핵심 작업 진행';
+    var rows = [
+      { no: '01', fname: base + '_01-문제현장.jpg', caption: region + ' ' + job + ' 전 — ' + (problem || '문제 부위를 정면에서 촬영') },
+      { no: '02', fname: base + '_02-작업중.jpg', caption: region + ' ' + job + ' 작업 중 — ' + solveTxt },
+      { no: '03', fname: base + '_03-마감결과.jpg', caption: region + ' ' + job + ' 후 — ' + solveTxt + ' 완료, 같은 각도에서 촬영' }
+    ];
+    lastRows = rows;
+    var html = '';
+    rows.forEach(function (r, i) {
+      html += '<div class="gen-row" data-i="' + i + '">' +
+        '<span class="gen-badge">' + r.no + '</span>' +
+        '<div class="gen-body">' +
+          '<span class="lbl">파일명</span><div class="fname" data-fname>' + BW.escapeHtml(r.fname) + '</div>' +
+          '<span class="lbl" style="margin-top:6px">캡션 1줄</span><div class="cap" data-cap>' + BW.escapeHtml(r.caption) + '</div>' +
+        '</div>' +
+        '<div class="gen-actions">' +
+          '<button type="button" class="copy-btn" data-copy="fname" data-label="파일명 복사"><span>파일명 복사</span></button>' +
+          '<button type="button" class="copy-btn" data-copy="cap" data-label="캡션 복사"><span>캡션 복사</span></button>' +
+        '</div>' +
+      '</div>';
+    });
+    genOut.innerHTML = html;
+    genOut.querySelectorAll('.gen-row').forEach(function (row) {
+      row.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var which = btn.dataset.copy;
+          var val = row.querySelector(which === 'fname' ? '[data-fname]' : '[data-cap]').textContent;
+          BW.copy(val, btn);
+        });
+      });
+    });
+  }
+
+  function persistGen() {
+    var o = {}; Object.keys(gF).forEach(function (k) { o[k] = gF[k].value; });
+    BW.save(GKEY, o);
+  }
+  Object.keys(gF).forEach(function (k) { gF[k].addEventListener('input', function () { persistGen(); genRows(); }); gF[k].addEventListener('change', function () { persistGen(); genRows(); }); });
+
+  $('copyAllGen').addEventListener('click', function () {
+    if (!lastRows.length) { BW.toast('먼저 지역·동과 시공명을 입력해 주세요'); return; }
+    var txt = lastRows.map(function (r) { return r.no + '. ' + r.fname + '\n   ' + r.caption; }).join('\n');
+    BW.copy(txt, this);
+  });
+  $('printBtn').addEventListener('click', function () { window.print(); });
+  $('resetChecks').addEventListener('click', function () {
+    state = {};
+    BW.save(KEY, state);
+    cardsEl.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = false; });
+    renderProgress();
+    BW.toast('체크를 모두 비웠습니다');
+  });
+
+  buildCards();
+  renderProgress();
+  $('printDate').textContent = todayStr();
+  gF.gDate.value = todayStr();
+
+  var saved = BW.load(GKEY, null);
+  if (saved) Object.keys(gF).forEach(function (k) { if (saved[k] && k !== 'gDate') gF[k].value = saved[k]; });
+  genRows();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>플레이스 상위 세팅 12점 점검표 | 바른웍스 무료 도구</title>
+<meta name="description" content="체크 12칸으로 우리 가게 네이버 플레이스의 빈칸을 찾는 무료 점검표. 점수·등급 자동 계산, 체크 자동 저장, 남은 항목 우선 액션과 결과 복사까지.">
+<meta name="theme-color" content="#F6F8FC">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="바른웍스">
+<meta property="og:url" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/place-checklist.html">
+<meta property="og:title" content="플레이스 상위 세팅 12점 점검표 | 바른웍스 무료 도구">
+<meta property="og:description" content="체크 12칸으로 플레이스 빈칸을 찾고 남은 항목을 우선순위대로. 점수·등급 자동 계산, 체크 자동 저장.">
+<meta property="og:image" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/assets/thumb_1.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="플레이스 상위 세팅 12점 점검표 | 바른웍스 무료 도구">
+<meta name="twitter:description" content="체크 12칸으로 플레이스 빈칸을 찾고 남은 항목을 우선순위대로.">
+<meta name="twitter:image" content="https://tkdrmsrla0-svg.github.io/gisulja/freebies/assets/thumb_1.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231D4ED8'/%3E%3Cpath d='M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z' fill='%23fff'/%3E%3Ccircle cx='32' cy='9' r='4.4' fill='%23F2B24C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+.score-card{position:sticky;top:68px;z-index:30;margin-top:22px;
+  background:linear-gradient(135deg,#FFFFFF 0%,#EFF6FF 100%);
+  border:1px solid rgba(29,78,216,.16);border-radius:24px;padding:20px 22px;
+  box-shadow:0 18px 36px -26px rgba(29,78,216,.45);}
+.score-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.score-num{font-size:2.5rem;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+.score-num small{font-size:1.05rem;font-weight:700;color:var(--muted);letter-spacing:-.02em}
+.grade-badge{font-size:.86rem;font-weight:800;border-radius:999px;padding:7px 14px;background:#fff;border:1px solid rgba(29,78,216,.22);color:var(--cobalt-deep);letter-spacing:-.02em}
+.grade-badge[data-g="S"]{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+.grade-badge[data-g="A"]{background:var(--cobalt-soft);color:var(--cobalt-deep)}
+.score-remain{margin-left:auto;font-size:.86rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.bar{position:relative;height:12px;border-radius:999px;background:#E2E8F0;margin-top:14px;overflow:hidden}
+.bar-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#60A5FA 0%,#1D4ED8 100%);transition:width .3s ease}
+@media (max-width:640px){
+  .score-card{top:62px;padding:16px}
+  .score-num{font-size:2rem}
+}
+.group{margin-top:22px}
+.group-title{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:800;letter-spacing:.02em;color:var(--cobalt-deep);margin-bottom:10px}
+.group-title i{width:8px;height:8px;border-radius:50%;background:var(--amber);flex:none;display:inline-block}
+.chk-list{display:flex;flex-direction:column;gap:10px}
+.chk{position:relative;display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid var(--line);
+  border-radius:18px;padding:14px 16px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;
+  -webkit-tap-highlight-color:transparent;}
+.chk:hover{border-color:rgba(29,78,216,.28)}
+.chk input{position:absolute;opacity:0;pointer-events:none}
+.chk .box{flex:none;width:26px;height:26px;border-radius:9px;border:2px solid #94A3B8;background:#fff;margin-top:1px;
+  display:grid;place-items:center;transition:all .15s}
+.chk .box svg{width:15px;height:15px;opacity:0;transform:scale(.6);transition:all .15s}
+.chk .txt{flex:1;min-width:0}
+.chk .txt strong{display:block;font-size:1rem;font-weight:800;letter-spacing:-.025em;line-height:1.42}
+.chk .txt small{display:block;margin-top:3px;font-size:.85rem;color:var(--muted);line-height:1.55}
+.chk .pt{flex:none;font-size:.72rem;font-weight:800;color:var(--muted);background:var(--mist);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.chk input:checked ~ .box{background:var(--cobalt);border-color:var(--cobalt)}
+.chk input:checked ~ .box svg{opacity:1;transform:scale(1)}
+.chk:has(input:checked){background:#F5F9FF;border-color:rgba(29,78,216,.22)}
+.chk:has(input:checked) .txt strong{color:var(--ink-2)}
+.chk:has(input:checked) .pt{background:var(--green-soft);color:var(--green)}
+.chk input:focus-visible ~ .box{outline:3px solid var(--cobalt);outline-offset:2px}
+
+.action-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 15px}
+.action-item + .action-item{margin-top:9px}
+.action-no{flex:none;width:30px;height:30px;border-radius:10px;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.86rem}
+.action-item .a-txt{flex:1;min-width:0}
+.action-item .a-txt strong{display:block;font-size:.95rem;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+.action-item .a-txt span{display:block;margin-top:3px;font-size:.85rem;color:var(--ink-2);line-height:1.55}
+.all-done{background:var(--green-soft);border:1px solid rgba(21,128,61,.22);border-radius:16px;padding:16px;color:#14532D;font-weight:700;font-size:.94rem;line-height:1.55}
+.result-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mini-note{font-size:.78rem;color:var(--muted);margin-top:10px;line-height:1.55}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="backlink" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>무료 자료 전체 보기</a>
+    <a class="topbar-brand" href="./" aria-label="바른웍스 무료 도구">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#1D4ED8"/><path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#fff"/><circle cx="32" cy="9" r="4.4" fill="#F2B24C"/></svg>
+      <span>바른웍스</span>
+    </a>
+    <a class="topbar-kakao" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer">오픈채팅 →</a>
+  </div>
+</header>
+
+<main class="wrap-narrow">
+  <section class="tool-head">
+    <span class="eyebrow"><span class="dot"></span>TOOL 01 · 플레이스 점검</span>
+    <h1 class="tool-title">플레이스 상위 세팅 12점 점검표</h1>
+    <p class="tool-lede">지금 우리 가게 플레이스에 <strong>이미 되어 있는 항목</strong>에만 체크하세요. 점수와 등급이 바로 나오고, <strong>비어 있는 항목 중 가장 먼저 손댈 3가지</strong>를 아래에 띄워 드립니다. 체크는 이 기기에 자동 저장됩니다.</p>
+  </section>
+
+  <section class="score-card" aria-label="현재 점수">
+    <div class="score-top">
+      <div class="score-num"><span id="scoreNow">0</span><small> / 12</small></div>
+      <span class="grade-badge" id="gradeBadge" data-g="D">D등급 · 첫 세팅 시작</span>
+      <span class="score-remain" id="remainText">남은 항목 12개</span>
+    </div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" aria-label="점검 완료 점수" id="scoreBar"><div class="bar-fill" id="barFill"></div></div>
+  </section>
+
+  <section class="panel mt-16" aria-label="점검 항목 12가지" id="checkPanel">
+    <div class="panel-head"><h2>체크리스트 12칸</h2><span class="sub">이미 되어 있는 것에만 체크 · 1칸 = 1점</span></div>
+    <div id="checkGroups"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="actionTitle">
+    <div class="panel-head"><h2 id="actionTitle">지금 가장 먼저 할 일</h2><span class="sub">비어 있는 항목 중 우선순위 3가지</span></div>
+    <div id="actionList"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="resultTitle">
+    <div class="panel-head"><h2 id="resultTitle">점검 결과</h2><span class="sub">카톡·메모에 붙여넣어 남겨 두세요</span></div>
+    <div class="result-box" id="resultBox" aria-live="polite"></div>
+    <div class="result-actions">
+      <button type="button" class="copy-btn" id="copyResultBtn" data-label="점검 결과 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        <span>점검 결과 복사</span>
+      </button>
+      <button type="button" class="btn btn-ghost btn-sm" id="resetBtn">체크 초기화</button>
+    </div>
+    <p class="mini-note">※ 입력·체크 내용은 서버로 전송되지 않고 이 기기의 브라우저에만 저장됩니다.</p>
+  </section>
+
+  <section class="page-cta" aria-labelledby="ctaTitle">
+    <h2 id="ctaTitle">12칸 중 빈칸이 3개 이상인가요?</h2>
+    <p>45초 채널 진단을 받으면 우리 가게의 노출 구멍 3가지와 첫 주 실행 순서를 1장 진단 카드로 정리해 드립니다. 오픈채팅방에서는 매주 새 무료 자료를 받습니다.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="../jindan/"><span>45초 채널 진단 받기</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn btn-amber" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer"><span>오픈채팅방 참여하기</span></a>
+      <a class="btn btn-ghost" href="./">다른 무료 도구 보기</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="site-foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F2B24C"/><path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#0F172A"/></svg>
+      <div><strong>바른웍스</strong><span>기술자의 브랜드를 만들어 주는 마케팅 프로</span></div>
+    </div>
+    <nav class="foot-links" aria-label="바로가기">
+      <a href="./">무료 도구 5종</a>
+      <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer">오픈채팅</a>
+      <a href="../jindan/">45초 채널 진단</a>
+      <a href="../landing/">바른웍스 메인</a>
+    </nav>
+    <p class="foot-note">© 2026 바른웍스 · 플레이스 상위 세팅 12점 점검표</p>
+  </div>
+</footer>
+
+<script src="assets/base.js"></script>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'bw_place_check_v1';
+  var GROUPS = [
+    { name: '기본 정보', items: [
+      { id: 'p1', title: '업체명에 지역 + 업종이 드러난다', desc: '예: "김포 전기공사 ○○전기". 이름만으로 검색에 걸립니다. 사업자등록명과 다르게 표시해도 됩니다.', doIt: '업체명 끝에 지역+업종을 붙여 저장하세요. 예: ○○전기 → 김포 전기공사 ○○전기' },
+      { id: 'p2', title: '대표 카테고리 + 추가 카테고리 3개 이상', desc: '전기공사·조명설치·누전수리 등. 카테고리가 검색 노출의 기본 축입니다.', doIt: '플레이스 관리 화면 → 카테고리에서 추가 카테고리 3개를 더 등록하세요.' },
+      { id: 'p3', title: '영업시간·휴무일·전화번호 입력, 전화 버튼 연결 확인', desc: '"영업 중" 표시와 전화 탭이 바로 문의를 만듭니다.', doIt: '영업시간·휴무일을 채우고, 대표 전화번호 옆 전화 버튼을 눌러 연결되는지 확인하세요.' },
+      { id: 'p4', title: '도로명 주소 + 상세 위치, 지도 핀 위치 일치', desc: '핀이 엉뚱하면 길찾기 문의가 끊깁니다.', doIt: '지도에서 핀을 실제 출입구 위치로 끌어 놓고 저장하세요.' }
+    ]},
+    { name: '검색 키워드', items: [
+      { id: 'p5', title: '대표 키워드 5개 이상 (지역 + 시공명 조합)', desc: '예: 김포 누전수리, 김포 조명설치. 키워드 조합기에서 바로 뽑아 넣을 수 있습니다.', doIt: '황금 키워드 조합기에서 뽑은 15개 중 5개를 골라 키워드칸에 넣으세요.' },
+      { id: 'p6', title: '업체 소개글 300자 이상', desc: '시공 범위·지역·해결 가능한 문제와 상담 방법을 적습니다.', doIt: '"○○동 전문 / 누전·배선·조명·차단기 / 상담 ○○○" 형식으로 300자 소개글을 쓰세요.' },
+      { id: 'p7', title: '시공사례(포스팅) 3건 이상', desc: '사진 + 증상 + 작업 내용 + 비용 범위 순서로 쌓습니다.', doIt: '최근 시공 3건을 사진 3장 + "증상 → 작업 → 비용 범위" 순서로 올리세요.' }
+    ]},
+    { name: '사진·리뷰·문의', items: [
+      { id: 'p8', title: '대표 사진 3장 이상 (실제 시공 전·후)', desc: '스톡 사진보다 현장 사진이 문의를 부릅니다.', doIt: '휴대폰에 있는 가장 깔끔한 시공 사진 3장을 대표 사진으로 올리세요.' },
+      { id: 'p9', title: '사진 총 15장 이상, 2주에 1장 이상 새로 추가', desc: '최신 사진이 쌓이면 "살아 있는 가게"로 보입니다.', doIt: '오늘 시공 사진 1장을 추가하고, 달력에 "2주 뒤 사진 1장" 알림을 걸어 두세요.' },
+      { id: 'p10', title: '리뷰 5개 이상 확보, 들어온 리뷰엔 모두 답글', desc: '답글은 다음 손님에게 보내는 안내문입니다.', doIt: '시공이 끝난 고객 3명에게 리뷰 요청 문자를 보내고, 달린 리뷰에 답글을 다세요.' },
+      { id: 'p11', title: '카톡 상담·전화·예약 버튼 중 1개 이상 활성화', desc: '손님이 망설이지 않게 바로 누를 수 있어야 합니다.', doIt: '플레이스 관리 화면에서 카톡 상담(또는 예약) 버튼을 켜고 오픈채팅을 연결하세요.' },
+      { id: 'p12', title: '메뉴·가격표에 대표 시공 3종 이상과 가격 범위 표시', desc: '가격이 보이면 "싼지 비싼지" 대신 "언제 되나요"를 묻습니다.', doIt: '대표 시공 3개와 "○○만원~" 가격 범위를 메뉴에 등록하세요.' }
+    ]}
+  ];
+  var ALL = [];
+  GROUPS.forEach(function (g) { g.items.forEach(function (it) { it.group = g.name; ALL.push(it); }); });
+  var TOTAL = ALL.length;
+  var state = BW.load(KEY, {});
+  var boxEl = document.getElementById('checkGroups');
+  var scoreNow = document.getElementById('scoreNow');
+  var gradeBadge = document.getElementById('gradeBadge');
+  var remainText = document.getElementById('remainText');
+  var barFill = document.getElementById('barFill');
+  var scoreBar = document.getElementById('scoreBar');
+  var actionList = document.getElementById('actionList');
+  var resultBox = document.getElementById('resultBox');
+
+  function gradeOf(score) {
+    if (score >= 12) return { g: 'S', label: 'S등급 · 세팅 완료' };
+    if (score >= 10) return { g: 'A', label: 'A등급 · 마무리 단계' };
+    if (score >= 7) return { g: 'B', label: 'B등급 · 기본 세팅 완료' };
+    if (score >= 4) return { g: 'C', label: 'C등급 · 세팅 진행 중' };
+    return { g: 'D', label: 'D등급 · 첫 세팅 시작' };
+  }
+
+  function buildDom() {
+    var html = '';
+    GROUPS.forEach(function (g) {
+      html += '<div class="group"><div class="group-title"><i></i>' + g.name + '</div><div class="chk-list">';
+      g.items.forEach(function (it) {
+        var idx = ALL.indexOf(it) + 1;
+        html += '<label class="chk" for="' + it.id + '">' +
+          '<input type="checkbox" id="' + it.id + '" data-id="' + it.id + '">' +
+          '<span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>' +
+          '<span class="txt"><strong>' + (idx < 10 ? '0' + idx : idx) + '. ' + it.title + '</strong><small>' + it.desc + '</small></span>' +
+          '<span class="pt">+1</span>' +
+          '</label>';
+      });
+      html += '</div></div>';
+    });
+    boxEl.innerHTML = html;
+    boxEl.querySelectorAll('input[type=checkbox]').forEach(function (cb) {
+      cb.checked = !!state[cb.dataset.id];
+      cb.addEventListener('change', function () {
+        state[cb.dataset.id] = cb.checked;
+        if (!cb.checked) delete state[cb.dataset.id];
+        BW.save(KEY, state);
+        render();
+      });
+    });
+  }
+
+  function unchecked() { return ALL.filter(function (it) { return !state[it.id]; }); }
+
+  function resultText(score, grade, left) {
+    var lines = [];
+    lines.push('[바른웍스] 플레이스 상위 세팅 12점 점검 결과');
+    lines.push('점수: ' + score + ' / ' + TOTAL + ' (' + Math.round(score / TOTAL * 100) + '%) · ' + grade.label);
+    lines.push('남은 항목: ' + left.length + '개');
+    if (left.length) {
+      lines.push('');
+      lines.push('우선 액션 ' + Math.min(3, left.length) + '가지:');
+      left.slice(0, 3).forEach(function (it, i) { lines.push((i + 1) + '. ' + it.doIt); });
+    } else {
+      lines.push('12개 항목 모두 완료 — 리뷰 답글과 주 1회 사진 추가만 이어가세요.');
+    }
+    lines.push('');
+    lines.push('무료 도구 → https://tkdrmsrla0-svg.github.io/gisulja/freebies/place-checklist.html');
+    return lines.join('\n');
+  }
+
+  function render() {
+    var score = TOTAL - unchecked().length;
+    var left = unchecked();
+    var grade = gradeOf(score);
+    scoreNow.textContent = score;
+    gradeBadge.textContent = grade.label;
+    gradeBadge.setAttribute('data-g', grade.g);
+    remainText.textContent = '남은 항목 ' + left.length + '개';
+    barFill.style.width = (score / TOTAL * 100) + '%';
+    scoreBar.setAttribute('aria-valuenow', String(score));
+    if (score === TOTAL) barFill.style.background = 'linear-gradient(90deg,#34D399 0%,#15803D 100%)';
+    else barFill.style.background = '';
+
+    if (!left.length) {
+      actionList.innerHTML = '<div class="all-done">12칸 모두 채웠습니다. 플레이스 세팅은 끝났으니, 이제 문의 응대와 리뷰 답글만 매일 챙기면 됩니다. 45초 진단으로 다음 우선순위도 확인해 보세요.</div>';
+    } else {
+      var h = '';
+      left.slice(0, 3).forEach(function (it, i) {
+        h += '<div class="action-item"><span class="action-no">' + (i + 1) + '</span><div class="a-txt"><strong>' + it.title + '</strong><span>' + it.doIt + '</span></div></div>';
+      });
+      actionList.innerHTML = h;
+    }
+    resultBox.textContent = resultText(score, grade, left);
+  }
+
+  document.getElementById('copyResultBtn').addEventListener('click', function () {
+    BW.copy(resultBox.textContent, this);
+  });
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    state = {};
+    BW.save(KEY, state);
+    boxEl.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = false; });
+    render();
+    BW.toast('체크를 모두 비웠습니다');
+  });
+
+  buildDom();
+  render();
+})();
+</script>
+</body>
+</html>
