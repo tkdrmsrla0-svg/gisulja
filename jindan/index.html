@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바른웍스 · 45초 채널 진단</title>
+<meta name="description" content="45초 채널 진단 — 적어주신 내용을 바탕으로, 내 가게 노출 구멍 3가지를 1장 진단 카드로 정리해 드립니다. 입력 내용은 이 기기에 자동 저장되고, 결과는 버튼 한 번으로 공유·복사됩니다.">
+<meta name="theme-color" content="#0D1C2F">
+<meta property="og:title" content="바른웍스 · 45초 채널 진단">
+<meta property="og:description" content="내 가게 노출 구멍 3가지와 첫 주 실행 우선순위를 1장 진단 카드로. 45초면 끝.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tkdrmsrla0-svg.github.io/gisulja/jindan/">
+<meta property="og:image" content="https://tkdrmsrla0-svg.github.io/gisulja/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231F49C4'/%3E%3Cpath d='M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z' fill='%23fff'/%3E%3Ccircle cx='32' cy='9' r='4.4' fill='%23F2B24C'/%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   바른웍스 · 45초 채널 진단 — 랜딩과 같은 paper & ink, cobalt & amber
+   ============================================================ */
+:root{
+  --paper:#F7F3EA;
+  --paper-2:#FFFDF8;
+  --white:#FFFFFF;
+  --ink:#10233B;
+  --ink-2:#33465F;
+  --muted:#5B6B80;
+  --line:rgba(16,35,59,.14);
+  --line-strong:rgba(16,35,59,.26);
+  --navy:#0D1C2F;
+  --navy-2:#14293F;
+  --navy-line:rgba(255,255,255,.16);
+  --cobalt:#1F49C4;
+  --cobalt-deep:#173A9E;
+  --cobalt-soft:#E7EDFC;
+  --amber:#F2B24C;
+  --amber-soft:#FBEBCB;
+  --amber-deep:#8F5A0E;
+  --mist:#EAF0FA;
+  --font-sans:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  --r-lg:28px;
+  --r-md:22px;
+  --shadow-card:0 30px 60px -44px rgba(13,28,47,.38);
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-sans);font-size:1rem;line-height:1.6;letter-spacing:-.012em;
+  word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased;
+  padding-bottom:calc(env(safe-area-inset-bottom,0px) + 28px);
+}
+button{font-family:inherit}
+input,textarea{font-family:inherit}
+a{color:inherit}
+h1,h2,h3,p,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+::selection{background:var(--amber);color:var(--navy)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px;border-radius:8px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.top{
+  position:sticky;top:0;z-index:40;
+  background:rgba(247,243,234,.94);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.top-inner{display:flex;align-items:center;gap:8px;max-width:720px;margin:0 auto;padding:10px 16px 6px;min-height:54px}
+.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;min-height:44px;min-width:0;flex:none}
+.brand svg{width:30px;height:30px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.12}
+.brand-txt strong{font-size:1rem;font-weight:800;letter-spacing:-.03em}
+.brand-txt small{font-size:.7rem;font-weight:700;color:var(--cobalt);letter-spacing:-.01em;margin-top:1px}
+.save-state{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--muted);white-space:nowrap;transition:color .2s}
+.save-state.flash{color:var(--cobalt)}
+.save-state.warn{color:var(--amber-deep)}
+.reset-btn{
+  flex:none;min-height:36px;padding:6px 11px;border-radius:999px;border:1px solid var(--line-strong);
+  background:transparent;color:var(--ink-2);font-size:.74rem;font-weight:800;letter-spacing:-.01em;cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;white-space:nowrap;
+}
+.reset-btn.armed{background:var(--amber-soft);border-color:var(--amber);color:var(--amber-deep)}
+.prog-wrap{display:flex;align-items:center;gap:10px;max-width:720px;margin:0 auto;padding:0 16px 10px}
+.prog-track{flex:1;height:8px;border-radius:999px;background:rgba(16,35,59,.1);overflow:hidden}
+.prog-track i{display:block;height:100%;width:33.333%;border-radius:999px;background:linear-gradient(90deg,var(--cobalt),var(--amber));transition:width .3s ease}
+.prog-text{flex:none;font-size:.74rem;font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums;letter-spacing:0}
+@media(max-width:369px){.save-state{display:none}.reset-btn{margin-left:auto}}
+
+/* ---------- layout ---------- */
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+/* ---------- intro ---------- */
+.intro{padding:22px 2px 6px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:800;color:var(--cobalt);letter-spacing:-.01em}
+.kicker::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--amber);flex:none}
+.intro h1{margin-top:8px;font-size:clamp(1.65rem,7.4vw,2.45rem);font-weight:800;line-height:1.2;letter-spacing:-.035em}
+.mark{background:linear-gradient(180deg,transparent 56%,var(--amber) 56%,var(--amber) 93%,transparent 93%);padding:0 .05em}
+.lead{margin-top:10px;font-size:.98rem;color:var(--ink-2);line-height:1.6}
+.points{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+.points li{position:relative;padding-left:22px;font-size:.86rem;color:var(--ink-2);line-height:1.5}
+.points li::before{content:"✓";position:absolute;left:0;top:0;font-weight:900;color:var(--cobalt);font-size:.82rem}
+.intro-note{margin-top:11px;padding-top:11px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);line-height:1.6}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 0 0}
+.steps li{min-width:0}
+.step-tab{
+  width:100%;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:6px 4px;
+  border-radius:14px;border:1.5px solid var(--line);background:var(--paper-2);color:var(--muted);
+  font-size:.8rem;font-weight:800;letter-spacing:-.02em;cursor:pointer;transition:background .15s,border-color .15s,color .15s;
+  -webkit-tap-highlight-color:transparent;
+}
+.step-tab .st-no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(16,35,59,.1);font-size:.7rem;flex:none}
+.step-tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.step-tab.on .st-no{background:var(--amber);color:var(--navy)}
+.step-tab .st-tx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:359px){.step-tab{font-size:.74rem;gap:4px}}
+
+.form-msg{
+  margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--amber-soft);border:1px solid var(--amber);
+  color:var(--amber-deep);font-size:.88rem;font-weight:700;line-height:1.5;
+}
+
+.step-head{padding:18px 2px 0}
+.step-eyebrow{font-size:.72rem;font-weight:800;color:var(--cobalt);letter-spacing:.06em}
+.step-head h2{margin-top:2px;font-size:1.42rem;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.step-head p{margin-top:4px;font-size:.86rem;color:var(--muted)}
+
+/* ---------- question card ---------- */
+.q{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:18px 16px 16px;margin-top:14px;box-shadow:var(--shadow-card);
+  scroll-margin-top:112px;transition:border-color .2s,box-shadow .2s;
+}
+.q.need{border-color:var(--amber);box-shadow:0 0 0 3px rgba(242,178,76,.3)}
+.q-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.q-no{
+  display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:24px;padding:0 7px;border-radius:999px;
+  background:var(--cobalt-soft);color:var(--cobalt-deep);font-size:.72rem;font-weight:800;letter-spacing:0;flex:none;
+}
+.q-title{font-size:1.04rem;font-weight:800;letter-spacing:-.025em;line-height:1.35;flex:1;min-width:0}
+.q-badge{flex:none;font-size:.68rem;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(16,35,59,.06);color:var(--muted)}
+.q-badge.req{background:var(--amber-soft);color:var(--amber-deep)}
+.cnt{flex:none;font-size:.7rem;font-weight:800;color:var(--cobalt);font-variant-numeric:tabular-nums}
+.q-help{margin-top:6px;font-size:.84rem;color:var(--muted);line-height:1.5}
+
+.field{
+  display:block;width:100%;margin-top:11px;min-height:52px;padding:13px 14px;border-radius:14px;
+  border:1.5px solid var(--line-strong);background:#fff;font-size:1rem;color:var(--ink);
+  -webkit-appearance:none;appearance:none;transition:border-color .15s,box-shadow .15s;
+}
+.field::placeholder{color:#8D9AAE}
+.field:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 4px rgba(31,73,196,.15)}
+textarea.field{min-height:82px;resize:vertical;line-height:1.55}
+@media(min-width:640px){.q{padding:22px 22px 20px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}
+.chip{
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border-radius:999px;
+  border:1.5px solid var(--line-strong);background:#fff;font-size:.93rem;font-weight:700;letter-spacing:-.02em;color:var(--ink-2);
+  cursor:pointer;transition:background .14s,border-color .14s,color .14s,transform .08s;
+  -webkit-tap-highlight-color:transparent;user-select:none;text-align:center;
+}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--cobalt);border-color:var(--cobalt);color:#fff;box-shadow:0 10px 20px -12px rgba(31,73,196,.7)}
+.chip[aria-pressed="true"]::before{content:"✓";font-weight:900;margin-right:5px;font-size:.82em}
+
+.other-wrap{margin-top:2px}
+.sub-q{margin-top:14px}
+.sub-lab{display:block;margin-top:14px;font-size:.86rem;font-weight:800;color:var(--ink-2);letter-spacing:-.015em}
+.sub-q .sub-lab{margin-top:0}
+.sub-q .chips{margin-top:8px}
+.sub-help{margin-top:2px;font-size:.78rem;color:var(--muted);line-height:1.5}
+.privacy{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--paper-2);padding:0 14px}
+.privacy summary{display:flex;align-items:center;min-height:48px;cursor:pointer;font-size:.82rem;font-weight:800;color:var(--ink-2);list-style:none}
+.privacy summary::-webkit-details-marker{display:none}
+.privacy summary::before{content:"＋";margin-right:8px;color:var(--cobalt);font-weight:900}
+.privacy[open] summary::before{content:"－"}
+.privacy-body{padding:0 0 14px;font-size:.79rem;color:var(--ink-2);line-height:1.65}
+.privacy-body p + p{margin-top:7px}
+.privacy-body b{color:var(--ink)}
+.char-count{display:block;margin-top:4px;text-align:right;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.cl-wrap{margin-top:4px}
+.cl-title{margin-top:12px;font-size:.8rem;font-weight:800;color:var(--ink-2)}
+.cl-row{display:block;margin-top:8px}
+.cl-label{display:block;font-size:.78rem;font-weight:800;color:var(--cobalt-deep);margin-bottom:4px}
+.cl-row .field{margin-top:0;min-height:48px;padding:11px 13px;font-size:.95rem}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:8px 10px 8px 20px;
+  border-radius:999px;border:1.5px solid transparent;background:none;cursor:pointer;
+  font-weight:800;font-size:1rem;letter-spacing:-.02em;line-height:1.25;text-decoration:none;text-align:center;
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease,filter .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn .arr{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:1.05rem;font-weight:800}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--cobalt);color:#fff;box-shadow:0 16px 30px -16px rgba(31,73,196,.8)}
+.btn-primary .arr{background:var(--amber);color:var(--navy)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line-strong)}
+.btn-amber{background:var(--amber);color:var(--navy);padding:8px 18px;box-shadow:0 12px 24px -16px rgba(143,90,14,.7)}
+.btn-block{display:flex;width:100%}
+.link-btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;
+  border:none;background:none;color:var(--cobalt);font-size:.9rem;font-weight:800;letter-spacing:-.01em;
+  text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer;
+}
+.link-btn:hover{color:var(--cobalt-deep)}
+
+.step-nav{display:flex;gap:10px;margin-top:16px}
+.step-nav .btn{flex:1}
+.step-nav .btn-prev{flex:0 0 auto;padding:8px 18px}
+.submit-area{margin-top:16px;display:flex;flex-direction:column;align-items:center}
+.submit-note{margin-top:10px;font-size:.8rem;color:var(--muted);text-align:center;line-height:1.5}
+.submit-area .link-btn{margin-top:4px}
+
+/* ---------- result ---------- */
+.result{padding:20px 0 8px}
+.res-title{display:flex;align-items:center;gap:9px;font-size:1.38rem;font-weight:800;letter-spacing:-.03em;line-height:1.3;outline:none}
+.res-check{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--amber);color:var(--navy);font-size:.95rem;font-weight:900;flex:none}
+.res-lead{margin-top:6px;font-size:.9rem;color:var(--ink-2)}
+
+.diag-card{
+  margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;
+  box-shadow:0 34px 64px -44px rgba(13,28,47,.5);
+}
+.diag-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 18px;background:var(--navy);color:#fff}
+.diag-brand{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.01em}
+.diag-brand i{width:9px;height:9px;border-radius:3px;background:var(--amber);flex:none}
+.diag-date{font-size:.74rem;color:rgba(255,255,255,.72);font-variant-numeric:tabular-nums;letter-spacing:0}
+.diag-body{padding:20px 16px 18px}
+@media(min-width:640px){.diag-body{padding:24px 24px 22px}}
+.diag-name{font-size:1.5rem;font-weight:800;letter-spacing:-.03em;line-height:1.25;overflow-wrap:anywhere}
+.diag-sub{margin-top:3px;font-size:.9rem;font-weight:700;color:var(--ink-2);overflow-wrap:anywhere}
+
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.stat-cell{display:flex;flex-direction:column;gap:2px;padding:11px 12px;border-radius:14px;background:var(--mist);min-width:0}
+.sc-l{font-size:.72rem;font-weight:700;color:var(--muted)}
+.sc-v{font-size:1.5rem;font-weight:800;color:var(--cobalt);line-height:1.15;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.sc-v.sm{font-size:1rem;color:var(--ink);overflow-wrap:anywhere}
+.sc-v.empty{color:var(--muted);font-weight:700}
+.stat-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mchip{display:inline-block;font-size:.76rem;font-weight:700;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.mchip.empty{color:var(--muted);border-style:dashed}
+
+.set-lab{margin-top:14px;font-size:.74rem;font-weight:800;color:var(--muted);letter-spacing:.02em}
+.set-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.set-item{display:flex;flex-direction:column;gap:1px;padding:9px 9px;border-radius:12px;border:1px solid var(--line);background:var(--paper-2);min-width:0}
+.set-item .st{font-size:.68rem;font-weight:800;letter-spacing:-.01em}
+.set-item .sn{font-size:.78rem;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.set-item.ok{background:var(--cobalt-soft);border-color:rgba(31,73,196,.3);color:var(--cobalt-deep)}
+.set-item.no{color:var(--muted)}
+
+.diag-h{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:1.02rem;font-weight:800;letter-spacing:-.025em;line-height:1.3}
+.diag-h .h-mark{width:8px;height:18px;border-radius:3px;background:var(--amber);flex:none}
+.diag-h b{color:var(--cobalt);font-weight:800}
+
+.holes{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.hole{display:flex;gap:11px;padding:13px 12px;border-radius:16px;border:1px solid var(--line);background:var(--paper-2)}
+.hole-no{flex:none;display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:var(--amber);color:var(--navy);font-size:.86rem;font-weight:800}
+.hole-box{min-width:0}
+.hole-t{display:block;font-size:.97rem;font-weight:800;letter-spacing:-.025em;line-height:1.4;overflow-wrap:anywhere}
+.hole-w{margin-top:3px;font-size:.85rem;color:var(--ink-2);line-height:1.55;overflow-wrap:anywhere}
+.hole-f{margin-top:6px;font-size:.85rem;font-weight:700;color:var(--cobalt-deep);line-height:1.5;overflow-wrap:anywhere}
+
+.kw-block{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.kw-row{display:flex;align-items:flex-start;gap:8px}
+.kw-lab{flex:none;width:66px;padding-top:5px;font-size:.72rem;font-weight:800;color:var(--muted)}
+.kw-chips{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.kw{display:inline-block;font-size:.8rem;font-weight:800;padding:5px 10px;border-radius:10px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.kw.user{background:var(--amber-soft);color:var(--amber-deep)}
+.kw.rec{background:var(--cobalt-soft);color:var(--cobalt-deep)}
+.kw.empty{background:rgba(16,35,59,.05);color:var(--muted);font-weight:700}
+
+.week{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.wk{display:flex;gap:10px;align-items:flex-start;padding:12px 13px;border-radius:16px;background:var(--navy);color:#fff}
+.wk-no{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--amber);color:var(--navy);font-size:.78rem;font-weight:800;margin-top:1px}
+.wk-tx{font-size:.9rem;font-weight:700;line-height:1.5;letter-spacing:-.015em;overflow-wrap:anywhere}
+
+.help-line{margin-top:14px;padding:12px 13px;border-radius:14px;background:var(--cobalt-soft);color:var(--cobalt-deep);font-size:.84rem;font-weight:700;line-height:1.55;overflow-wrap:anywhere}
+.diag-foot{margin-top:16px;font-size:.72rem;color:var(--muted);text-align:center}
+
+/* ---------- share ---------- */
+.share{margin-top:20px;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 16px;box-shadow:var(--shadow-card)}
+@media(min-width:640px){.share{padding:24px 22px}}
+.share-h{font-size:1.14rem;font-weight:800;letter-spacing:-.025em}
+.share-lead{margin-top:4px;font-size:.86rem;color:var(--muted);line-height:1.5}
+#shareBtn{margin-top:14px}
+.share-alt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.btn-half{min-height:52px;padding:8px 10px;font-size:.9rem;gap:6px}
+@media(max-width:339px){.share-alt{grid-template-columns:1fr}}
+.hint{margin-top:10px;min-height:1.35em;font-size:.88rem;font-weight:800;line-height:1.5;color:var(--cobalt-deep)}
+.hint.ok{color:var(--cobalt-deep)}
+.hint.warn{color:var(--amber-deep)}
+.pulse{animation:kakaoPulse 1.1s ease-in-out 2}
+@keyframes kakaoPulse{0%,100%{box-shadow:0 12px 24px -16px rgba(143,90,14,.7)}50%{box-shadow:0 0 0 6px rgba(242,178,76,.55)}}
+
+.sum-label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;font-size:.8rem;font-weight:800;color:var(--ink-2)}
+.sum-label span{font-size:.7rem;font-weight:700;color:var(--muted)}
+.summary-box{
+  display:block;width:100%;margin-top:6px;min-height:240px;padding:12px 12px;border-radius:14px;
+  border:1.5px dashed var(--line-strong);background:#fff;font-size:.82rem;line-height:1.58;color:var(--ink-2);
+  resize:vertical;overflow-wrap:anywhere;white-space:pre-wrap;
+}
+.summary-box:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 4px rgba(31,73,196,.13)}
+.note{margin-top:7px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.resnav{margin-top:14px;display:flex;justify-content:center}
+
+/* ---------- footer, toast ---------- */
+.foot{max-width:720px;margin:26px auto 0;padding:0 16px;font-size:.74rem;color:var(--muted);text-align:center;line-height:1.65}
+.toast{
+  position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(14px);
+  background:var(--navy);color:#fff;font-size:.86rem;font-weight:700;padding:11px 18px;border-radius:999px;
+  box-shadow:0 16px 30px -12px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+  z-index:80;max-width:calc(100% - 28px);text-align:center;line-height:1.4;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="https://tkdrmsrla0-svg.github.io/gisulja/landing/" aria-label="바른웍스 홈">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F49C4"/><path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#fff"/><circle cx="32" cy="9" r="4.4" fill="#F2B24C"/></svg>
+      <span class="brand-txt"><strong>바른웍스</strong><small>45초 채널 진단</small></span>
+    </a>
+    <span class="save-state" id="saveState" aria-hidden="true">자동 저장</span>
+    <button type="button" class="reset-btn" id="resetBtn">작성 내용 초기화</button>
+  </div>
+  <div class="prog-wrap">
+    <div class="prog-track" id="progTrack" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-label="진단 진행 단계"><i id="progFill"></i></div>
+    <span class="prog-text" id="progText">STEP 1 / 3</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= INTRO ================= -->
+  <section class="intro" id="intro">
+    <p class="kicker">바른웍스 · 45초 채널 진단</p>
+    <h1>내 가게 노출 구멍,<br><span class="mark">45초</span>면 정리해 드립니다.</h1>
+    <p class="lead">적어주신 내용을 바탕으로, 내 가게 노출 구멍 3가지를 1장 진단 카드로 정리해 드립니다.</p>
+    <p class="intro-note">공사는 저희가 하지 않습니다. 바르게 일하는 기술자가 제값 받게 만듭니다.<br>경력·숫자는 실제 있는 것만 적어주세요. 비밀번호는 받지 않습니다. 문장이 안 돼도 괜찮아요 — 떠오르는 대로.</p>
+    <ul class="points">
+      <li>탭 위주 3단계 · 약 45초 — 필수는 상호명·업종·지역 3가지뿐</li>
+      <li>입력 즉시 이 기기에 자동 저장 — 새로고침해도 그대로</li>
+      <li>결과는 버튼 한 번으로 공유·복사 — 서버로 보내지 않아 실패가 없습니다</li>
+    </ul>
+  </section>
+
+  <!-- ================= FORM ================= -->
+  <form id="jindanForm" novalidate autocomplete="off">
+
+    <ol class="steps" id="stepTabs" aria-label="진단 단계">
+      <li><button type="button" class="step-tab on" data-step="1" aria-current="step"><span class="st-no">1</span><span class="st-tx">가게 기본</span></button></li>
+      <li><button type="button" class="step-tab" data-step="2"><span class="st-no">2</span><span class="st-tx">채널·노출</span></button></li>
+      <li><button type="button" class="step-tab" data-step="3"><span class="st-no">3</span><span class="st-tx">고민·목표</span></button></li>
+    </ol>
+
+    <p class="form-msg" id="formMsg" role="alert" hidden></p>
+
+    <!-- ========== STEP 1 ========== -->
+    <section class="step-panel" data-step="1" aria-labelledby="step1-title">
+      <div class="step-head">
+        <span class="step-eyebrow">STEP 1</span>
+        <h2 id="step1-title">가게 기본·연락 정보</h2>
+        <p>신뢰·통일 체크용이에요. 이름·업종·지역 3가지만 필수입니다.</p>
+      </div>
+
+      <div class="q" id="q-name">
+        <div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">상호명 / 활동명</h3><span class="q-badge req">필수</span></div>
+        <p class="q-help">손님이 부르는 이름 그대로 적어주세요.</p>
+        <input class="field" id="q_name" data-key="name" type="text" maxlength="40" placeholder="예: 바른 도배, 지유전기" autocomplete="off" enterkeyhint="next">
+      </div>
+
+      <div class="q" id="q-owner">
+        <div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">대표님 성함 / 닉네임</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">진단서에 어떻게 불러드릴지 적어주세요.</p>
+        <input class="field" id="q_owner" data-key="owner" type="text" maxlength="30" placeholder="예: 김사장, 토리도배" autocomplete="off" enterkeyhint="next">
+      </div>
+
+      <div class="q" id="q-biz">
+        <div class="q-head"><span class="q-no">Q3</span><h3 class="q-title">업종</h3><span class="q-badge req">필수</span></div>
+        <p class="q-help">가장 가까운 업종 하나를 골라주세요.</p>
+        <div class="chips" id="bizChips" role="group" aria-label="업종">
+          <button type="button" class="chip" data-group="bizType" data-value="도배·장판" aria-pressed="false">도배·장판</button>
+          <button type="button" class="chip" data-group="bizType" data-value="전기·조명" aria-pressed="false">전기·조명</button>
+          <button type="button" class="chip" data-group="bizType" data-value="설비·누수" aria-pressed="false">설비·누수</button>
+          <button type="button" class="chip" data-group="bizType" data-value="에어컨·청소" aria-pressed="false">에어컨·청소</button>
+          <button type="button" class="chip" data-group="bizType" data-value="인테리어·목공" aria-pressed="false">인테리어·목공</button>
+          <button type="button" class="chip" data-group="bizType" data-value="기타 직접입력" aria-pressed="false">기타 직접입력</button>
+        </div>
+        <div class="other-wrap" id="q2otherWrap" hidden>
+          <input class="field" id="q_bizOther" data-key="bizTypeOther" type="text" maxlength="30" placeholder="업종을 직접 적어주세요 (예: 창호·방충망)" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="q" id="q-work">
+        <div class="q-head"><span class="q-no">Q4</span><h3 class="q-title">주력 시공 · 가장 돈이 되는 작업</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">가장 문의가 많거나 단가가 높은 작업 1~2개. 쉼표로 구분해 주세요.</p>
+        <input class="field" id="q_work" data-key="mainWork" type="text" maxlength="60" placeholder="예: 실크도배, 누수탐지, 분전반 교체" autocomplete="off" enterkeyhint="next">
+      </div>
+
+      <div class="q" id="q-region">
+        <div class="q-head"><span class="q-no">Q5</span><h3 class="q-title">주 활동 지역</h3><span class="q-badge req">필수</span></div>
+        <p class="q-help">손님이 주로 찾아오는 동네를 시·구·동까지 적어주세요.</p>
+        <input class="field" id="q_region" data-key="region" type="text" maxlength="40" placeholder="예: 고양 덕양구 행신동, 제주시" autocomplete="off" enterkeyhint="next">
+      </div>
+
+      <div class="q" id="q-contact">
+        <div class="q-head"><span class="q-no">Q6</span><h3 class="q-title">대표 연락처 (전화 또는 카톡 ID)</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">진단 결과를 바로 연결해 드릴 때만 씁니다. 이 페이지에서 공개되지 않습니다.</p>
+        <input class="field" id="q_contact" data-key="contact" type="text" maxlength="40" inputmode="tel" placeholder="예: 010-0000-0000 또는 카톡 ID" autocomplete="off">
+      </div>
+
+      <div class="q" id="q-consistency">
+        <div class="q-head"><span class="q-no">Q7</span><h3 class="q-title">주소·전화번호가 채널마다 같나요?</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">플레이스·블로그·SNS에 적힌 주소와 전화번호가 서로 같은지 골라주세요. 여기서 많이들 막힙니다.</p>
+        <div class="chips" role="group" aria-label="주소·전화번호 일치 여부">
+          <button type="button" class="chip" data-group="consistency" data-value="모두 일치" aria-pressed="false">모두 일치</button>
+          <button type="button" class="chip" data-group="consistency" data-value="2개 이상 섞여 있음" aria-pressed="false">2개 이상 섞여 있음</button>
+          <button type="button" class="chip" data-group="consistency" data-value="아직 미등록" aria-pressed="false">아직 미등록</button>
+          <button type="button" class="chip" data-group="consistency" data-value="잘 모름" aria-pressed="false">잘 모름</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-record">
+        <div class="q-head"><span class="q-no">Q8</span><h3 class="q-title">실력·경력 — 프로필 재료</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">정확하지 않아도 괜찮아요. 어림잡아 골라주세요.</p>
+
+        <div class="sub-q">
+          <p class="sub-lab">경력</p>
+          <div class="chips" role="group" aria-label="경력">
+            <button type="button" class="chip" data-group="career" data-value="1년 미만" aria-pressed="false">1년 미만</button>
+            <button type="button" class="chip" data-group="career" data-value="1~3년" aria-pressed="false">1~3년</button>
+            <button type="button" class="chip" data-group="career" data-value="3~5년" aria-pressed="false">3~5년</button>
+            <button type="button" class="chip" data-group="career" data-value="5~10년" aria-pressed="false">5~10년</button>
+            <button type="button" class="chip" data-group="career" data-value="10년 이상" aria-pressed="false">10년 이상</button>
+          </div>
+        </div>
+
+        <div class="sub-q">
+          <p class="sub-lab">지금까지 시공 대략 몇 건</p>
+          <div class="chips" role="group" aria-label="시공 건수">
+            <button type="button" class="chip" data-group="cases" data-value="50건 미만" aria-pressed="false">50건 미만</button>
+            <button type="button" class="chip" data-group="cases" data-value="50~200건" aria-pressed="false">50~200건</button>
+            <button type="button" class="chip" data-group="cases" data-value="200~500건" aria-pressed="false">200~500건</button>
+            <button type="button" class="chip" data-group="cases" data-value="500건 이상" aria-pressed="false">500건 이상</button>
+            <button type="button" class="chip" data-group="cases" data-value="세기 어려움" aria-pressed="false">세기 어려움</button>
+          </div>
+        </div>
+
+        <div class="sub-q">
+          <p class="sub-lab">주 고객</p>
+          <div class="chips" role="group" aria-label="주 고객">
+            <button type="button" class="chip" data-group="customer" data-value="아파트" aria-pressed="false">아파트</button>
+            <button type="button" class="chip" data-group="customer" data-value="주택·빌라" aria-pressed="false">주택·빌라</button>
+            <button type="button" class="chip" data-group="customer" data-value="상가·매장" aria-pressed="false">상가·매장</button>
+            <button type="button" class="chip" data-group="customer" data-value="공장·건물" aria-pressed="false">공장·건물</button>
+            <button type="button" class="chip" data-group="customer" data-value="골고루" aria-pressed="false">골고루</button>
+          </div>
+        </div>
+
+        <label class="sub-lab" for="q_solved">자주 해결하는 문제 3가지</label>
+        <p class="sub-help">이게 블로그 글감이 됩니다. 예: 곰팡이, 들뜸, 누수</p>
+        <input class="field" id="q_solved" data-key="solved" type="text" maxlength="80" placeholder="예: 곰팡이, 들뜸, 누수" autocomplete="off">
+      </div>
+
+      <div class="step-nav">
+        <button type="button" class="btn btn-primary btn-block btn-next" data-nav="next"><span>다음: 채널·노출</span><span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <!-- ========== STEP 2 ========== -->
+    <section class="step-panel" data-step="2" aria-labelledby="step2-title" hidden>
+      <div class="step-head">
+        <span class="step-eyebrow">STEP 2</span>
+        <h2 id="step2-title">채널·노출·증거 자산 현황</h2>
+        <p>지금 어디에 어떻게 보이는지 점검합니다.</p>
+      </div>
+
+      <div class="q" id="q-channels">
+        <div class="q-head"><span class="q-no">Q9</span><h3 class="q-title">지금 운영 중인 채널</h3><span class="q-badge">복수 선택</span></div>
+        <p class="q-help">운영 중인 곳을 모두 골라주세요. 없으면 ‘아직 없음’.</p>
+        <div class="chips" role="group" aria-label="운영 중인 채널">
+          <button type="button" class="chip" data-group="channels" data-value="네이버 플레이스" aria-pressed="false">네이버 플레이스</button>
+          <button type="button" class="chip" data-group="channels" data-value="블로그" aria-pressed="false">블로그</button>
+          <button type="button" class="chip" data-group="channels" data-value="인스타그램" aria-pressed="false">인스타그램</button>
+          <button type="button" class="chip" data-group="channels" data-value="스레드" aria-pressed="false">스레드</button>
+          <button type="button" class="chip" data-group="channels" data-value="당근마켓" aria-pressed="false">당근마켓</button>
+          <button type="button" class="chip" data-group="channels" data-value="유튜브" aria-pressed="false">유튜브</button>
+          <button type="button" class="chip" data-group="channels" data-value="숨고·플랫폼" aria-pressed="false">숨고·플랫폼</button>
+          <button type="button" class="chip" data-group="channels" data-value="아직 없음" aria-pressed="false">아직 없음</button>
+        </div>
+        <div class="cl-wrap" id="channelLinks" hidden></div>
+      </div>
+
+      <div class="q" id="q-keywords">
+        <div class="q-head"><span class="q-no">Q10</span><h3 class="q-title">목표 키워드 1~3개</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">손님이 검색창에 쳤으면 하는 말을 적어주세요. 쉼표로 구분.</p>
+        <input class="field" id="q_keywords" data-key="keywords" type="text" maxlength="80" placeholder="예: 덕양구 도배, 김포 누수탐지" autocomplete="off">
+      </div>
+
+      <div class="q" id="q-review">
+        <div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">네이버 플레이스 방문자 리뷰 수</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">플레이스가 없다면 ‘아직 없음’, 모르면 ‘잘 모름’을 골라주세요.</p>
+        <div class="chips" role="group" aria-label="플레이스 방문자 리뷰 수">
+          <button type="button" class="chip" data-group="review" data-value="아직 없음" aria-pressed="false">아직 없음</button>
+          <button type="button" class="chip" data-group="review" data-value="1~5개" aria-pressed="false">1~5개</button>
+          <button type="button" class="chip" data-group="review" data-value="6~20개" aria-pressed="false">6~20개</button>
+          <button type="button" class="chip" data-group="review" data-value="21개 이상" aria-pressed="false">21개 이상</button>
+          <button type="button" class="chip" data-group="review" data-value="잘 모름" aria-pressed="false">잘 모름</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-posting">
+        <div class="q-head"><span class="q-no">Q12</span><h3 class="q-title">블로그·SNS 최근 업로드 주기</h3><span class="q-badge">선택</span></div>
+        <div class="chips" role="group" aria-label="최근 업로드 주기">
+          <button type="button" class="chip" data-group="posting" data-value="거의 안 올림" aria-pressed="false">거의 안 올림</button>
+          <button type="button" class="chip" data-group="posting" data-value="월 1~2회" aria-pressed="false">월 1~2회</button>
+          <button type="button" class="chip" data-group="posting" data-value="주 1회 이상" aria-pressed="false">주 1회 이상</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-photos">
+        <div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">전·후 시공 사진 보유 여부</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">시공 전·후 사진이 핸드폰에 얼마나 있나요?</p>
+        <div class="chips" role="group" aria-label="전·후 시공 사진 보유">
+          <button type="button" class="chip" data-group="photos" data-value="충분함 (20장+)" aria-pressed="false">충분함 (20장+)</button>
+          <button type="button" class="chip" data-group="photos" data-value="조금 있음" aria-pressed="false">조금 있음</button>
+          <button type="button" class="chip" data-group="photos" data-value="거의 없음" aria-pressed="false">거의 없음</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-inflow">
+        <div class="q-head"><span class="q-no">Q14</span><h3 class="q-title">현재 주요 유입 경로</h3><span class="q-badge">최대 2개</span><span class="cnt" id="inflowCount">0/2</span></div>
+        <p class="q-help">지금 문의가 주로 어디서 오나요?</p>
+        <div class="chips" role="group" aria-label="현재 주요 유입 경로">
+          <button type="button" class="chip" data-group="inflow" data-value="지인 소개" aria-pressed="false">지인 소개</button>
+          <button type="button" class="chip" data-group="inflow" data-value="숨고·플랫폼" aria-pressed="false">숨고·플랫폼</button>
+          <button type="button" class="chip" data-group="inflow" data-value="네이버 검색" aria-pressed="false">네이버 검색</button>
+          <button type="button" class="chip" data-group="inflow" data-value="인스타·스레드" aria-pressed="false">인스타·스레드</button>
+          <button type="button" class="chip" data-group="inflow" data-value="당근" aria-pressed="false">당근</button>
+          <button type="button" class="chip" data-group="inflow" data-value="광고" aria-pressed="false">광고</button>
+        </div>
+      </div>
+
+      <div class="step-nav">
+        <button type="button" class="btn btn-ghost btn-prev" data-nav="prev">← 이전</button>
+        <button type="button" class="btn btn-primary btn-next" data-nav="next"><span>다음: 고민·목표</span><span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <!-- ========== STEP 3 ========== -->
+    <section class="step-panel" data-step="3" aria-labelledby="step3-title" hidden>
+      <div class="step-head">
+        <span class="step-eyebrow">STEP 3</span>
+        <h2 id="step3-title">고민·목표·실행 여건</h2>
+        <p>처방과 다음 단계를 정하는 마지막 단계예요.</p>
+      </div>
+
+      <div class="q" id="q-pains">
+        <div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">지금 가장 답답한 점</h3><span class="q-badge">최대 3개</span><span class="cnt" id="painCount">0/3</span></div>
+        <p class="q-help">제일 신경 쓰이는 것부터 골라주세요.</p>
+        <div class="chips" role="group" aria-label="가장 답답한 점">
+          <button type="button" class="chip" data-group="pains" data-value="검색해도 안 나옴" aria-pressed="false">검색해도 안 나옴</button>
+          <button type="button" class="chip" data-group="pains" data-value="문의가 뜸함" aria-pressed="false">문의가 뜸함</button>
+          <button type="button" class="chip" data-group="pains" data-value="단가 후려치기" aria-pressed="false">단가 후려치기</button>
+          <button type="button" class="chip" data-group="pains" data-value="후기 부탁이 어색함" aria-pressed="false">후기 부탁이 어색함</button>
+          <button type="button" class="chip" data-group="pains" data-value="올릴 시간이 없음" aria-pressed="false">올릴 시간이 없음</button>
+          <button type="button" class="chip" data-group="pains" data-value="광고비만 나가고 효과 모름" aria-pressed="false">광고비만 나가고 효과 모름</button>
+          <button type="button" class="chip" data-group="pains" data-value="지인 소개에만 의존" aria-pressed="false">지인 소개에만 의존</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-goal">
+        <div class="q-head"><span class="q-no">Q16</span><h3 class="q-title">해결하고 싶은 월 목표 문의 수</h3><span class="q-badge">선택</span></div>
+        <div class="chips" role="group" aria-label="월 목표 문의 수">
+          <button type="button" class="chip" data-group="goal" data-value="3~5건" aria-pressed="false">3~5건</button>
+          <button type="button" class="chip" data-group="goal" data-value="5~10건" aria-pressed="false">5~10건</button>
+          <button type="button" class="chip" data-group="goal" data-value="10~20건" aria-pressed="false">10~20건</button>
+          <button type="button" class="chip" data-group="goal" data-value="20건+" aria-pressed="false">20건+</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-ticket">
+        <div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">객단가 · 평균 시공 금액대</h3><span class="q-badge">선택</span></div>
+        <div class="chips" role="group" aria-label="평균 시공 금액대">
+          <button type="button" class="chip" data-group="ticket" data-value="30만 원 미만" aria-pressed="false">30만 원 미만</button>
+          <button type="button" class="chip" data-group="ticket" data-value="30~100만 원" aria-pressed="false">30~100만 원</button>
+          <button type="button" class="chip" data-group="ticket" data-value="100~300만 원" aria-pressed="false">100~300만 원</button>
+          <button type="button" class="chip" data-group="ticket" data-value="300만 원+" aria-pressed="false">300만 원+</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-time">
+        <div class="q-head"><span class="q-no">Q18</span><h3 class="q-title">직접 운영할 수 있는 시간 여력</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">마케팅·글쓰기·리뷰 요청에 쓸 수 있는 시간이요.</p>
+        <div class="chips" role="group" aria-label="운영 시간 여력">
+          <button type="button" class="chip" data-group="time" data-value="거의 시간 없음" aria-pressed="false">거의 시간 없음</button>
+          <button type="button" class="chip" data-group="time" data-value="주 1시간 미만" aria-pressed="false">주 1시간 미만</button>
+          <button type="button" class="chip" data-group="time" data-value="주 2~3시간" aria-pressed="false">주 2~3시간</button>
+          <button type="button" class="chip" data-group="time" data-value="주 4시간 이상" aria-pressed="false">주 4시간 이상</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-adhistory">
+        <div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">과거 마케팅·광고 경험과 실패 이유</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">해봤는데 별 효과가 없었던 이야기가 있으면 적어주세요.</p>
+        <textarea class="field" id="q_adHistory" data-key="adHistory" maxlength="200" rows="2" placeholder="예: 플레이스 광고 3개월 했는데 문의가 그대로였어요"></textarea>
+      </div>
+
+      <div class="q" id="q-help">
+        <div class="q-head"><span class="q-no">Q20</span><h3 class="q-title">원하는 도움 방식</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">지금 마음에 가까운 것 하나를 골라주세요.</p>
+        <div class="chips" role="group" aria-label="원하는 도움 방식">
+          <button type="button" class="chip" data-group="help" data-value="무료 1장 진단 먼저" aria-pressed="false">무료 1장 진단 먼저</button>
+          <button type="button" class="chip" data-group="help" data-value="30분 원격 진단(9.9만) 관심" aria-pressed="false">30분 원격 진단(9.9만) 관심</button>
+          <button type="button" class="chip" data-group="help" data-value="28일 실제 노출사례 파트너 관심" aria-pressed="false">28일 실제 노출사례 파트너 관심</button>
+        </div>
+      </div>
+
+      <div class="q" id="q-brand">
+        <div class="q-head"><span class="q-no">Q21</span><h3 class="q-title">한 줄 브랜드 재료</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">프로필 4줄·소개글의 재료가 됩니다. 문장이 안 돼도 괜찮아요, 떠오르는 대로 한 줄씩.</p>
+
+        <label class="sub-lab" for="q_brandLine">나를 한 문장으로 소개한다면</label>
+        <input class="field" id="q_brandLine" data-key="brandLine" type="text" maxlength="100" placeholder="예: 덕양구 아파트 도배는 마감까지 내가 직접 봅니다" autocomplete="off">
+
+        <label class="sub-lab" for="q_brandRule">손님에게 꼭 지키는 나만의 원칙</label>
+        <input class="field" id="q_brandRule" data-key="brandRule" type="text" maxlength="100" placeholder="예: 견적서에 자재·인건비를 나눠서 적어드립니다" autocomplete="off">
+
+        <label class="sub-lab" for="q_brandExtra">남들은 당연히 여겨 안 하는데, 나는 꼭 하는 것</label>
+        <input class="field" id="q_brandExtra" data-key="brandExtra" type="text" maxlength="100" placeholder="예: 시공 3일 뒤 상태 확인 전화" autocomplete="off">
+
+        <label class="sub-lab" for="q_brandWin">남들은 포기했는데 내가 해낸 일 · 사고를 미리 막은 일</label>
+        <input class="field" id="q_brandWin" data-key="brandWin" type="text" maxlength="100" placeholder="예: 옆집 누수 원인을 찾아 두 집을 살렸습니다" autocomplete="off">
+
+        <label class="sub-lab" for="q_brandWhy">나는 왜 이 일을 하나</label>
+        <input class="field" id="q_brandWhy" data-key="brandWhy" type="text" maxlength="100" placeholder="예: 손님이 고쳐진 집을 보고 안심하는 얼굴이 좋아서" autocomplete="off">
+      </div>
+
+      <div class="q" id="q-memo">
+        <div class="q-head"><span class="q-no">Q22</span><h3 class="q-title">자유 메모</h3><span class="q-badge">선택</span></div>
+        <p class="q-help">요즘 어떤 손님이 많이 오는지, 특별히 신경 쓰는 부분 등 자유롭게.</p>
+        <textarea class="field" id="q_memo" data-key="memo" maxlength="200" rows="2" placeholder="예: 아파트 입주 물량이 많은 동네예요"></textarea>
+        <span class="char-count" id="memoCount">0/200</span>
+      </div>
+
+      <div class="q" id="q-receive">
+        <div class="q-head"><span class="q-no">Q23</span><h3 class="q-title">결과 받으실 방법</h3><span class="q-badge">선택</span></div>
+        <div class="chips" role="group" aria-label="결과 받을 방법">
+          <button type="button" class="chip" data-group="receive" data-value="오픈방에서 받기" aria-pressed="false">오픈방에서 받기</button>
+          <button type="button" class="chip" data-group="receive" data-value="1:1 카톡으로 받기" aria-pressed="false">1:1 카톡으로 받기</button>
+        </div>
+      </div>
+
+      <details class="privacy">
+        <summary>개인정보 안내 — 무엇을 받고, 어디에 쓰나요?</summary>
+        <div class="privacy-body">
+          <p><b>이 페이지는 서버로 아무것도 보내지 않습니다.</b> 입력하신 내용은 이 기기(브라우저)에만 저장되고, 아래 ‘진단서 전체 내용’을 오픈카톡방·1:1 카톡으로 직접 보내실 때에만 바른웍스가 받습니다.</p>
+          <p><b>받는 것</b> — 상호·대표명, 지역, 업종, 연락처, 경력·강점·원칙 등 위 답변. 주민등록번호·계좌·카드번호·비밀번호는 받지 않습니다.</p>
+          <p><b>쓰는 곳</b> — 진단 카드·키워드 설계·실행 처방과 회신, 이 하나입니다. 판매하거나 다른 기술자에게 넘기지 않습니다.</p>
+          <p><b>보유 기간</b> — 결과물 전달일부터 1년. 그 전에라도 “지워주세요” 한마디면 즉시 삭제합니다. 언제든 열람·정정·삭제를 요구하실 수 있습니다.</p>
+          <p><b>거부할 권리</b> — 보내지 않으셔도 됩니다. 이 페이지의 ‘작성 내용 초기화’ 버튼을 누르면 이 기기의 기록이 바로 지워집니다.</p>
+        </div>
+      </details>
+
+      <div class="submit-area">
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+          <span>진단 결과 보기</span>
+          <span class="arr" aria-hidden="true">→</span>
+        </button>
+        <p class="submit-note">버튼을 누르면 이 기기에서 바로 진단 카드가 만들어집니다. 제출 실패는 없어요.</p>
+        <button type="button" class="link-btn btn-prev" data-nav="prev">← 이전 단계로</button>
+      </div>
+    </section>
+  </form>
+
+  <!-- ================= RESULT ================= -->
+  <section class="result" id="resultView" hidden aria-labelledby="resTitle">
+    <h2 class="res-title" id="resTitle" tabindex="-1"><span class="res-check" aria-hidden="true">✓</span>진단 카드가 완성됐어요</h2>
+    <p class="res-lead">‘결과 공유해서 보내기’ 한 번이면 카톡·문자로 바로 전달됩니다.</p>
+
+    <article class="diag-card" id="diagCard" aria-label="바른웍스 45초 채널 진단 카드">
+      <div class="diag-top">
+        <span class="diag-brand"><i></i>바른웍스 · 45초 채널 진단</span>
+        <span class="diag-date" id="diagDate"></span>
+      </div>
+      <div class="diag-body">
+        <h3 class="diag-name" id="diagName"></h3>
+        <p class="diag-sub" id="diagSub"></p>
+
+        <div class="stat-grid">
+          <div class="stat-cell"><span class="sc-l">운영 채널</span><b class="sc-v"><span id="statChannels">0</span>개</b></div>
+          <div class="stat-cell"><span class="sc-l">플레이스 리뷰</span><b class="sc-v sm" id="statReview">미입력</b></div>
+          <div class="stat-cell"><span class="sc-l">최근 업로드</span><b class="sc-v sm" id="statPosting">미입력</b></div>
+          <div class="stat-cell"><span class="sc-l">전·후 사진</span><b class="sc-v sm" id="statPhotos">미입력</b></div>
+        </div>
+        <div class="stat-chips" id="statChips"></div>
+
+        <p class="set-lab">기본 3종 세트</p>
+        <div class="set-row" id="setRow"></div>
+
+        <h3 class="diag-h"><span class="h-mark"></span>우선 고칠 노출 구멍 <b>Top 3</b></h3>
+        <ol class="holes" id="holeList"></ol>
+
+        <h3 class="diag-h"><span class="h-mark"></span>추천 키워드 설계</h3>
+        <div class="kw-block" id="kwBlock"></div>
+
+        <h3 class="diag-h"><span class="h-mark"></span>첫 주 실행 우선순위</h3>
+        <ol class="week" id="weekList"></ol>
+
+        <p class="help-line" id="helpLine" hidden></p>
+        <p class="diag-foot">점수 대신 지금 바로 고칠 수 있는 구멍만 짚었습니다. · 바른웍스</p>
+      </div>
+    </article>
+
+    <div class="share" id="sharePanel">
+      <h3 class="share-h">이 진단 결과 보내기</h3>
+      <p class="share-lead">입력하신 모든 내용과 진단이 한 통에 정리돼 있어요. 프로필 4줄 · 플레이스 소개글 · 견적서 기준 · 후기 요청 문구까지 이 진단서 하나로 만듭니다.</p>
+
+      <button type="button" class="btn btn-primary btn-block" id="shareBtn">
+        <span>📤 결과 공유해서 보내기</span>
+        <span class="arr" aria-hidden="true">↗</span>
+      </button>
+      <div class="share-alt">
+        <button type="button" class="btn btn-ghost btn-half" id="copyBtn"><span>📋 내용 복사하기</span></button>
+        <a class="btn btn-amber btn-half" id="kakaoBtn" href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer"><span>💬 오픈카톡방 열기</span></a>
+      </div>
+      <p class="hint" id="shareHint" aria-live="polite"></p>
+
+      <label class="sum-label" for="summaryBox">진단서 전체 내용 <span>길게 눌러 전체 복사</span></label>
+      <textarea class="summary-box" id="summaryBox" readonly rows="18" aria-label="진단서 전체 내용 요약"></textarea>
+
+      <p class="note">📋 아래 상자를 길게 눌러 전체 복사하셔도 됩니다.</p>
+      <p class="note">📸 이 화면을 캡처해서 보내주셔도 바로 진단 카드로 만들어 드립니다.</p>
+      <p class="note">🔒 입력하신 내용은 이 브라우저 안에서만 계산·저장되며, 어디로도 자동 전송되지 않습니다.</p>
+
+      <div class="resnav">
+        <button type="button" class="link-btn" id="editBtn">← 답변 수정하기</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<p class="foot">바른웍스 · 기술자의 브랜드를 만들어 주는 마케팅 프로 · 전기 13년차<br>공사는 저희가 하지 않습니다. 바르게 일하는 기술자가 제값 받게 만듭니다.<br>이 진단은 브라우저 안에서만 계산됩니다. 입력 내용은 자동으로 외부에 전송되지 않습니다.</p>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="max-width:720px;margin:16px auto;padding:0 16px;color:#8F5A0E;font-weight:700">이 진단은 자바스크립트가 켜져 있어야 작동합니다. 브라우저 설정에서 자바스크립트를 허용해 주세요.</p></noscript>
+
+<script>
+(function(){
+'use strict';
+
+var KEY = 'barunworks_jindan_v2';
+var PAGE_URL = 'https://tkdrmsrla0-svg.github.io/gisulja/jindan/';
+var DEFAULT = {
+  view:'form', step:1,
+  name:'', owner:'', bizType:'', bizTypeOther:'', mainWork:'', region:'', contact:'', consistency:'',
+  channels:[], channelLinks:{}, keywords:'', review:'', posting:'', photos:'', inflow:[],
+  career:'', cases:'', customer:'', solved:'',
+  pains:[], goal:'', ticket:'', time:'', adHistory:'', help:'',
+  brandLine:'', brandRule:'', brandExtra:'', brandWin:'', brandWhy:'',
+  memo:'', receive:''
+};
+var DEFAULT_JSON = JSON.stringify(DEFAULT);
+
+function $(sel, root){ return (root || document).querySelector(sel); }
+function scrollTopInstant(){
+  var de = document.documentElement;
+  var prev = de.style.scrollBehavior;
+  de.style.scrollBehavior = 'auto';
+  window.scrollTo(0, 0);
+  de.style.scrollBehavior = prev;
+}
+function $$(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+function el(tag, cls, text){ var n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined && text !== null) n.textContent = text; return n; }
+
+var state = JSON.parse(DEFAULT_JSON);
+try {
+  var raw = localStorage.getItem(KEY);
+  if (raw) {
+    var saved = JSON.parse(raw);
+    if (saved && typeof saved === 'object') {
+      for (var k in DEFAULT) { if (Object.prototype.hasOwnProperty.call(saved, k) && saved[k] !== undefined && saved[k] !== null) state[k] = saved[k]; }
+      if (!Array.isArray(state.channels)) state.channels = [];
+      if (!Array.isArray(state.inflow)) state.inflow = [];
+      if (!Array.isArray(state.pains)) state.pains = [];
+      if (!state.channelLinks || typeof state.channelLinks !== 'object') state.channelLinks = {};
+      if ([1,2,3].indexOf(Number(state.step)) === -1) state.step = 1; else state.step = Number(state.step);
+      if (state.view !== 'result') state.view = 'form';
+    }
+  }
+} catch (e) { /* 저장된 값 읽기 실패 — 기본값으로 시작 */ }
+
+var formEl = $('#jindanForm'), introEl = $('#intro'), resultEl = $('#resultView');
+var saveStateEl = $('#saveState'), resetBtn = $('#resetBtn'), formMsg = $('#formMsg');
+var lastSummary = '';
+
+/* ---------------- chips 설정 ---------------- */
+var GROUPS = {
+  bizType: { multi:false },
+  consistency: { multi:false },
+  channels: { multi:true, exclusive:'아직 없음' },
+  review: { multi:false },
+  posting: { multi:false },
+  photos: { multi:false },
+  inflow: { multi:true, max:2 },
+  pains: { multi:true, max:3 },
+  goal: { multi:false },
+  ticket: { multi:false },
+  time: { multi:false },
+  help: { multi:false },
+  receive: { multi:false },
+  career: { multi:false },
+  cases: { multi:false },
+  customer: { multi:false }
+};
+var LINK_PH = {
+  '네이버 플레이스':'플레이스 주소 또는 업체 ID',
+  '블로그':'블로그 주소 또는 아이디',
+  '인스타그램':'@아이디 또는 프로필 링크',
+  '스레드':'@아이디 또는 프로필 링크',
+  '당근마켓':'비즈프로필 이름 또는 링크',
+  '유튜브':'채널 주소 또는 @핸들',
+  '숨고·플랫폼':'프로필 링크'
+};
+
+/* ---------------- 저장 ---------------- */
+var saveTimer = null;
+function persist(flash){
+  if (flash === undefined) flash = true;
+  try {
+    localStorage.setItem(KEY, JSON.stringify(state));
+    if (flash) {
+      saveStateEl.textContent = '저장됨 ✓';
+      saveStateEl.classList.add('flash');
+      saveStateEl.classList.remove('warn');
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function(){ saveStateEl.textContent = '자동 저장'; saveStateEl.classList.remove('flash'); }, 1300);
+    }
+  } catch (e) {
+    saveStateEl.textContent = '자동 저장 제한';
+    saveStateEl.classList.add('warn');
+  }
+}
+
+/* ---------------- toast ---------------- */
+var toastTimer = null;
+function toast(msg){
+  var t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2800);
+}
+
+/* ---------------- 동적 UI ---------------- */
+function syncBizOther(){
+  $('#q2otherWrap').hidden = state.bizType !== '기타 직접입력';
+}
+function renderChannelLinks(){
+  var box = $('#channelLinks');
+  var chs = state.channels.filter(function(c){ return c !== '아직 없음'; });
+  box.textContent = '';
+  if (!chs.length) { box.hidden = true; return; }
+  box.hidden = false;
+  box.appendChild(el('p','cl-title','채널별 링크·아이디 (아는 만큼만 적어도 돼요)'));
+  chs.forEach(function(ch){
+    var row = el('label','cl-row'); row.dataset.ch = ch;
+    row.appendChild(el('span','cl-label', ch));
+    var inp = el('input','field cl-input');
+    inp.type = 'text'; inp.maxLength = 200; inp.autocomplete = 'off';
+    inp.placeholder = LINK_PH[ch] || '주소 또는 아이디';
+    inp.value = state.channelLinks[ch] || '';
+    row.appendChild(inp);
+    box.appendChild(row);
+  });
+}
+function applyChipStates(){
+  $$('.chip').forEach(function(c){
+    var g = c.dataset.group, v = c.dataset.value, cur = state[g];
+    var on = Array.isArray(cur) ? cur.indexOf(v) > -1 : cur === v;
+    c.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+function updateCounters(){
+  var inf = $('#inflowCount'), pn = $('#painCount'), mc = $('#memoCount');
+  if (inf) inf.textContent = state.inflow.length + '/2';
+  if (pn) pn.textContent = state.pains.length + '/3';
+  if (mc) mc.textContent = state.memo.length + '/200';
+}
+function afterChange(){
+  syncBizOther(); applyChipStates(); updateCounters(); persist();
+}
+
+function handleChipClick(chip){
+  var g = chip.dataset.group, v = chip.dataset.value, cfg = GROUPS[g];
+  if (!cfg) return;
+  if (!cfg.multi) {
+    state[g] = (state[g] === v) ? '' : v;
+  } else if (cfg.exclusive && v === cfg.exclusive) {
+    state[g] = (state[g].indexOf(v) > -1) ? [] : [v];
+  } else {
+    var arr = state[g].filter(function(x){ return x !== (cfg.exclusive || '__'); });
+    if (arr.indexOf(v) > -1) arr = arr.filter(function(x){ return x !== v; });
+    else if (cfg.max && arr.length >= cfg.max) { toast('최대 ' + cfg.max + '개까지 고를 수 있어요. 하나를 빼고 골라주세요.'); return; }
+    else arr = arr.concat(v);
+    state[g] = arr;
+  }
+  var q = chip.closest('.q'); if (q) q.classList.remove('need');
+  if (formMsg && !formMsg.hidden) { formMsg.hidden = true; formMsg.textContent = ''; }
+  syncBizOther(); renderChannelLinks(); applyChipStates(); updateCounters(); persist();
+  if (g === 'bizType' && state.bizType === '기타 직접입력') { var o = $('#q_bizOther'); if (o) { try { o.focus(); } catch(e){} } }
+}
+
+/* ---------------- 단계 ---------------- */
+function renderStep(scrollTop){
+  $$('.step-panel').forEach(function(p){ p.hidden = Number(p.dataset.step) !== state.step; });
+  $$('.step-tab').forEach(function(t){
+    var on = Number(t.dataset.step) === state.step;
+    t.classList.toggle('on', on);
+    if (on) t.setAttribute('aria-current','step'); else t.removeAttribute('aria-current');
+  });
+  var pct = Math.round(state.step / 3 * 100);
+  $('#progFill').style.width = pct + '%';
+  $('#progText').textContent = 'STEP ' + state.step + ' / 3';
+  $('#progTrack').setAttribute('aria-valuenow', String(state.step));
+  if (scrollTop) scrollTopInstant();
+}
+
+function syncForm(){
+  $$('[data-key]').forEach(function(inp){ inp.value = state[inp.dataset.key] || ''; });
+  syncBizOther(); renderChannelLinks(); applyChipStates(); updateCounters();
+  $$('.q.need').forEach(function(q){ q.classList.remove('need'); });
+  formMsg.hidden = true; formMsg.textContent = '';
+}
+
+function showForm(){
+  resultEl.hidden = true; introEl.hidden = false; formEl.hidden = false;
+  renderStep(false); scrollTopInstant();
+}
+
+/* ---------------- 이벤트 ---------------- */
+formEl.addEventListener('click', function(e){
+  var chip = e.target.closest('.chip');
+  if (chip) { handleChipClick(chip); return; }
+  var tab = e.target.closest('.step-tab');
+  if (tab) { state.step = Number(tab.dataset.step); persist(false); renderStep(true); return; }
+  var nav = e.target.closest('[data-nav]');
+  if (nav) {
+    if (nav.dataset.nav === 'next' && state.step < 3) { state.step++; persist(false); renderStep(true); }
+    else if (nav.dataset.nav === 'prev' && state.step > 1) { state.step--; persist(false); renderStep(true); }
+  }
+});
+
+formEl.addEventListener('input', function(e){
+  var t = e.target;
+  if (t.dataset && t.dataset.key) {
+    state[t.dataset.key] = t.value;
+  } else if (t.classList && t.classList.contains('cl-input')) {
+    var row = t.closest('.cl-row'); if (row) state.channelLinks[row.dataset.ch] = t.value;
+  } else { return; }
+  var q = t.closest('.q'); if (q) q.classList.remove('need');
+  if (formMsg && !formMsg.hidden) { formMsg.hidden = true; formMsg.textContent = ''; }
+  afterChange();
+});
+
+function requiredMissing(){
+  var miss = [];
+  if (!state.name.trim()) miss.push({ label:'상호명/활동명', q:'#q-name', focus:'#q_name' });
+  var bizOk = state.bizType && (state.bizType !== '기타 직접입력' || state.bizTypeOther.trim());
+  if (!bizOk) miss.push({ label:'업종', q:'#q-biz', focus: state.bizType === '기타 직접입력' ? '#q_bizOther' : '#bizChips .chip' });
+  if (!state.region.trim()) miss.push({ label:'주 활동 지역', q:'#q-region', focus:'#q_region' });
+  return miss;
+}
+
+formEl.addEventListener('submit', function(e){
+  e.preventDefault();
+  var miss = requiredMissing();
+  if (miss.length) {
+    state.step = 1; persist(false); renderStep(false);
+    $$('.q.need').forEach(function(q){ q.classList.remove('need'); });
+    miss.forEach(function(m){ var q = $(m.q); if (q) q.classList.add('need'); });
+    formMsg.hidden = false;
+    formMsg.textContent = '필수 ' + miss.length + '가지만 채우면 진단 카드가 나와요: ' + miss.map(function(m){ return m.label; }).join(', ');
+    var first = $(miss[0].focus);
+    if (first) {
+      try { first.scrollIntoView({ block:'center', behavior:'smooth' }); } catch (er) { first.scrollIntoView(); }
+      try { first.focus({ preventScroll:true }); } catch (er2) { try { first.focus(); } catch (er3) {} }
+    }
+    toast('필수 항목을 확인해 주세요');
+    return;
+  }
+  formMsg.hidden = true; formMsg.textContent = '';
+  $$('.q.need').forEach(function(q){ q.classList.remove('need'); });
+  state.view = 'result'; persist(false);
+  showResult(true);
+});
+
+/* ---------------- 초기화 ---------------- */
+var resetArmed = false, resetT = null;
+function disarmReset(){
+  resetArmed = false; resetBtn.textContent = '작성 내용 초기화'; resetBtn.classList.remove('armed'); clearTimeout(resetT);
+}
+resetBtn.addEventListener('click', function(){
+  if (!resetArmed) {
+    resetArmed = true; resetBtn.textContent = '한 번 더 누르면 초기화'; resetBtn.classList.add('armed');
+    resetT = setTimeout(disarmReset, 3500); return;
+  }
+  disarmReset();
+  try { localStorage.removeItem(KEY); } catch (e) {}
+  state = JSON.parse(DEFAULT_JSON);
+  syncForm(); state.step = 1; persist(false); showForm();
+  toast('작성 내용을 지웠어요');
+});
+
+/* ============================================================
+   진단 로직
+   ============================================================ */
+function splitList(str){
+  return String(str || '').split(/[,，\n]/).map(function(x){ return x.trim(); }).filter(Boolean);
+}
+
+function computeDiagnosis(s){
+  var bizFull = s.bizType === '기타 직접입력' ? (s.bizTypeOther.trim() || '기타') : (s.bizType || '업종 미입력');
+  var bizShort = bizFull.split(/[·,/\s]/).filter(Boolean)[0] || bizFull;
+  var region = s.region.trim();
+  var rTokens = region.split(/\s+/).filter(Boolean);
+  var regionShort = rTokens.length ? rTokens[rTokens.length - 1] : '';
+  var works = s.mainWork.split(/[,，/·\n]/).map(function(x){ return x.trim(); }).filter(Boolean).slice(0, 2);
+  var work1 = works[0] || '';
+  var kw = (regionShort && work1) ? (regionShort + ' ' + work1)
+         : (work1 ? work1 : (regionShort ? (regionShort + ' ' + bizShort) : bizShort));
+
+  var channels = s.channels.filter(function(c){ return c !== '아직 없음'; });
+  function has(c){ return channels.indexOf(c) > -1; }
+  var place = has('네이버 플레이스'), blog = has('블로그');
+  var sns = has('인스타그램') || has('스레드') || has('유튜브');
+
+  var cand = [];
+  function push(prio, t, w, f, five){ cand.push({ prio: prio, t: t, w: w, f: f, five: five }); }
+
+  /* --- 주소·전화 일관성 (토리도배 사례형 핵심 구멍) --- */
+  if (s.consistency === '2개 이상 섞여 있음') {
+    push(10, '채널마다 주소·전화번호가 달라요', '손님이 다른 가게로 오해하고, 네이버가 같은 가게로 묶어주지 않아 검색 신뢰가 떨어집니다.', '플레이스·블로그·SNS의 상호·주소·전화를 사업자 정보 그대로 하나로 통일하세요.', '플레이스의 사업자 정보(주소·전화)를 복사해 블로그·SNS 프로필에 그대로 붙여넣기.');
+  } else if (s.consistency === '아직 미등록') {
+    push(10, '주소·전화가 아직 등록되지 않았어요', '검색·지도에 뜨려면 사업자 정보(주소·전화)가 먼저 등록돼 있어야 합니다.', '네이버 플레이스에 사업자 정보부터 등록하세요(무료).', '네이버 플레이스 앱 → 내 업체 등록 → 상호·주소·전화 입력.');
+  } else if (s.consistency === '잘 모름') {
+    push(8, '주소·전화가 채널마다 같은지 확인이 필요해요', '같은 가게인데 정보가 다르면 검색에서 하나로 합쳐지지 않습니다.', '플레이스·블로그·SNS 프로필을 나란히 열어 주소·전화·상호 3가지를 비교하세요.', '플레이스·블로그·인스타 프로필을 나란히 열어 주소·전화·상호 비교하기.');
+  }
+
+  /* --- 채널 --- */
+  if (channels.length === 0) {
+    push(9, '검색에 잡히는 채널이 0개예요', '손님이 ‘지역+업종’으로 검색해도 내 가게가 나올 곳이 하나도 없습니다.', '네이버 플레이스에 사업자 등록(무료) → 이름을 ‘' + kw + '’ 형태로 저장하세요.', '네이버 플레이스 앱에서 ‘내 업체 등록’ 시작 → 이름 ‘' + kw + '’로 저장.');
+  } else {
+    if (!place) {
+      push(9, '네이버 플레이스가 없어요', '급한 손님은 네이버 지도에서 먼저 찾습니다. 플레이스가 없으면 검색 결과에 아예 뜨지 않아요.', '플레이스 등록 후 이름을 ‘' + kw + '’처럼 지역+주력 작업으로 맞추세요.', '네이버 플레이스에 업체 등록 → 이름 ‘' + kw + '’로 저장 (무료, 5분).');
+    } else {
+      if (s.review === '아직 없음' || s.review === '1~5개') {
+        push(9, '플레이스 리뷰가 적어 상위 3곳에 밀려요', '방문자 리뷰 ‘' + s.review + '’. 같은 동네 상위 업체는 보통 20개 이상에서 순위가 갈립니다.', '시공 직후 고객에게 리뷰 링크 한 줄 보내기 — 첫 10개가 관문입니다.', '플레이스 관리 → 리뷰 → ‘리뷰 링크 복사’ → 지난 고객 2명에게 한 줄로 보내기.');
+      } else if (s.review === '6~20개') {
+        push(6, '리뷰 20개 고지가 눈앞이에요', '6~20개 구간은 상위 3곳과 격차가 벌어지는 지점입니다.', '주 1건 리뷰 요청 루틴을 만들면 8주 안에 20개를 넘길 수 있어요.', '이번 주 시공 고객 1명에게 리뷰 링크 보내기.');
+      } else if (s.review === '21개 이상') {
+        push(4, '리뷰 다음 관문은 사진 후기예요', '리뷰 21개 이상은 상위권 신호입니다. 이제는 질보다 사진 후기가 문의를 가릅니다.', '최근 시공 고객 3명에게 사진 한 장을 같이 부탁해 보세요.', '지난 고객 1명에게 ‘사진 후기’ 부탁 메시지 보내기.');
+      } else {
+        push(7, '플레이스 리뷰 수를 모르고 있어요', '세지 않는 항목은 늘지 않습니다. 먼저 현재 숫자를 확인하세요.', '플레이스 관리 → 리뷰에서 지금 개수부터 확인하세요.', '플레이스 앱 → 리뷰 → 지금 개수를 확인해 메모.');
+      }
+    }
+    if (!blog) push(8, '블로그가 없어 검색 유입을 놓치고 있어요', '‘지역+주력 작업+시공’ 검색은 블로그 글이 상단을 채웁니다.', '현장 사진 3컷 + 3줄 설명이면 1편에 12분이면 끝납니다.', '블로그 앱 → 최근 현장 사진 3장 + 3줄 설명으로 글 1편 올리기.');
+    if (!sns) push(7, '작업 사진이 쌓일 채널이 없어요', '요즘 손님은 글보다 사진으로 신뢰를 봅니다.', '인스타그램·스레드 중 1개만 골라 시공 사진 3장부터 올리세요.', '인스타그램 프로필에 시공 사진 3장 + 소개 한 줄 올리기.');
+    var linkCount = 0;
+    channels.forEach(function(c){ if (String(s.channelLinks[c] || '').trim()) linkCount++; });
+    if (linkCount === 0) push(6, '채널 링크·아이디가 비어 있어요', '소개해도 손님이 확인할 곳이 없으면 문의로 이어지지 않아요.', '플레이스 주소 1개만이라도 프로필 링크에 넣어두세요.', '플레이스 주소를 복사해 인스타·스레드 프로필 링크에 붙여넣기.');
+  }
+
+  /* --- 업로드 주기 / 사진 --- */
+  if (s.posting === '거의 안 올림') push(8, '최근 업로드가 멈춰 있어요', '마지막 글이 언제인지 보이지 않으면 손님은 가게가 쉬는 줄 압니다.', '현장 3컷 + 3줄 설명으로 주 1편만 올려도 ‘살아 있는 가게’로 보입니다.', '오늘 현장 사진 3장 + 3줄 설명으로 글 1편 올리기.');
+  else if (s.posting === '월 1~2회') push(5, '업로드가 월 1~2회로 띄엄띄엄해요', '검색은 최근 글에 더 무게를 둡니다.', '같은 요일 같은 시간에 주 1편으로 올려보세요.', '이번 주 발행 요일·시간을 정해 알람 걸기.');
+  if (s.photos === '거의 없음') push(8, '전·후 시공 사진이 거의 없어요', '같은 시공도 전·후 사진이 있으면 문의율이 크게 달라집니다.', '핸드폰 앨범에서 전·후 사진 5쌍만 골라 ‘전/후’ 폴더로 정리하세요.', '앨범에서 전·후 사진 5쌍을 골라 ‘전/후’ 폴더에 정리하기.');
+  else if (s.photos === '조금 있음') push(5, '사진은 있는데 양과 정리가 부족해요', '사진 수가 적으면 기술이 얕아 보입니다.', '전·후 5쌍을 골라 플레이스·블로그에 같은 순서로 올리세요.', '전·후 사진 2쌍을 골라 플레이스 사진에 올리기.');
+  if (String(s.solved || '').trim() === '') push(4, '자주 해결한 문제가 정리돼 있지 않아요', '손님이 검색하는 건 업종 이름이 아니라 ‘증상’입니다. 곰팡이·들뜸·누수처럼요.', '자주 해결한 문제 3가지를 적어 블로그 글 제목과 플레이스 소개에 쓰세요.', '자주 해결한 문제 3가지를 메모에 적기.');
+  var brandFilled = [s.brandLine, s.brandRule, s.brandExtra, s.brandWin, s.brandWhy].filter(function(x){ return String(x || '').trim(); }).length;
+  if (brandFilled === 0) push(4, '한 문장 소개·원칙이 비어 있어요', '프로필 4줄과 소개글은 ‘나는 누구·무엇을 어떻게’ 한 문장에서 시작합니다.', '‘나를 한 문장으로’에 들어갈 한 줄만 적어두세요. 손님이 비교할 기준이 됩니다.', '‘나를 한 문장으로’에 들어갈 한 줄을 메모에 적기.');
+
+  /* --- 유입 경로 --- */
+  if (s.inflow.length === 1 && s.inflow[0] === '지인 소개') {
+    push(8, '유입이 지인 소개 한 곳에만 기대고 있어요', '소개는 끊기면 바로 문의가 0이 됩니다. 검색 채널이 두 번째 기둥이어야 합니다.', '소개받은 손님이 검색해 확인할 플레이스·블로그를 먼저 채우세요.', '소개받은 손님이 검색할 이름 ‘' + kw + '’로 플레이스 이름 저장.');
+  } else if (s.inflow.indexOf('광고') > -1 && (!place || s.review === '아직 없음' || s.review === '1~5개' || s.review === '잘 모름')) {
+    push(8, '광고비가 기본이 빈 곳으로 새고 있어요', '사진·리뷰·소개가 빈 상태의 광고는 클릭만 사고 문의로 이어지지 않습니다.', '광고를 잠시 멈추고 플레이스 사진·리뷰·소개 3종부터 채우세요.', '광고를 잠시 끄고 플레이스 사진 10장 올리기.');
+  }
+
+  /* --- 목표 키워드 --- */
+  var kwUser = splitList(s.keywords).slice(0, 3);
+  if (!kwUser.length) {
+    push(6, '목표 키워드가 비어 있어요', '무엇으로 검색되고 싶은지 정하지 않으면 이름·소개·글 제목이 흩어집니다.', '‘' + kw + '’를 시작 키워드로 이름·소개 첫 줄·글 제목에 똑같이 쓰세요.', '플레이스 소개 첫 줄에 ‘' + kw + '’ 넣고 저장.');
+  } else {
+    var allWithRegion = kwUser.every(function(k){
+      return rTokens.some(function(t){ return k.indexOf(t) > -1; }) || (regionShort && k.indexOf(regionShort) > -1);
+    });
+    if (!allWithRegion) {
+      push(7, '목표 키워드에 지역 이름이 빠져 있어요', '손님은 ‘지역+작업’으로 검색합니다. 지역이 없으면 전국 업체들과 경쟁하게 됩니다.', '‘' + kw + '’처럼 지역명을 앞에 붙여 3개 이내로 다듬으세요.', '목표 키워드를 ‘' + kw + '’ 형식으로 고쳐 메모에 저장.');
+    }
+  }
+
+  /* --- 답답한 점 --- */
+  var PAIN = {
+    '검색해도 안 나옴': [9, '‘검색해도 안 나옴’ — 이름이 지역+작업이 아니에요', '이름·소개 첫 줄에 ‘지역+주력 작업’ 단어가 없으면 검색에서 밀립니다.', '플레이스 이름과 소개 첫 줄에 ‘' + kw + '’를 넣고 저장하세요.', '플레이스 이름을 ‘' + kw + '’로 바꾸고 저장.'],
+    '문의가 뜸함': [8, '문의 동선이 길어요', '보고 난 사람이 전화·카톡을 찾는 데 탭이 여러 번 필요하면 그냥 나갑니다.', '프로필 링크 첫 칸에 오픈카톡·전화를 바로 연결하세요.', '프로필 링크 첫 번째를 오픈카톡으로 바꾸기.'],
+    '단가 후려치기': [8, '가격 기준이 안 보여 손님이 먼저 깎아요', '기준 가격이 없으면 손님은 일단 낮게 부르고 시작합니다.', '대표 시공 3개의 가격대와 포함 범위를 프로필·플레이스에 먼저 적어두세요.', '대표 시공 3개 가격대를 메모에 적어 프로필에 붙이기.'],
+    '후기 부탁이 어색함': [7, '후기 요청 문구가 없어요', '부탁할 말이 없어서 계속 미루게 됩니다.', '시공 직후 사진 1장과 함께 보낼 3줄 문구를 저장해 두세요.', '후기 요청 3줄 문구를 오늘 쓰는 메모에 저장.'],
+    '올릴 시간이 없음': [6, '‘시간이 없음’은 기준이 없어서예요', '새로 쓰려니 막힙니다. 현장 기록을 그대로 옮기면 됩니다.', '현장 3컷 + 3줄 공식으로 오늘 1편만 올려보세요.', '오늘 현장 사진 3장과 3줄 설명으로 글 1편 올리기.'],
+    '광고비만 나가고 효과 모름': [8, '광고 전에 기본이 비어 있어요', '사진·리뷰·소개가 빈 플레이스에 광고비를 넣으면 돈이 그냥 나갑니다.', '광고를 잠시 멈추고 사진 10장·소개글·리뷰부터 채우세요.', '광고를 잠시 끄고 플레이스 사진 10장 올리기.'],
+    '지인 소개에만 의존': [8, '지인 소개가 끊기면 문의도 0이 돼요', '소개는 통제가 안 됩니다. 검색으로 들어오는 두 번째 기둥이 필요합니다.', '소개받은 손님이 검색해 확인할 플레이스·블로그를 먼저 채우세요.', '소개받은 손님이 검색할 이름 ‘' + kw + '’로 플레이스 이름 저장.']
+  };
+  s.pains.forEach(function(p){ if (PAIN[p]) push.apply(null, PAIN[p]); });
+
+  /* --- 시간 여력 --- */
+  if (s.time === '거의 시간 없음') {
+    push(7, '직접 운영할 시간이 거의 없어요', '리뷰 요청·글쓰기·플레이스 관리를 직접 하기 어려우면, 한 가지 루틴만 남기거나 도움을 받는 범위를 정해야 합니다.', '욕심내지 말고 ‘리뷰 요청’ 하나만 남기고, 나머지는 30분 원격 진단에서 범위를 정하세요.', '지난 고객 3명에게 보낼 리뷰 요청 3줄 문구를 저장하기.');
+  } else if (s.time === '주 1시간 미만') {
+    push(5, '주 1시간 미만이면 딱 한 가지만 하세요', '여러 채널을 동시에 시작하면 금방 멈춥니다.', '리뷰 요청과 글 1편 중 하나만 골라 주간 루틴으로 만드세요.', '이번 주에 할 한 가지(리뷰 요청 또는 글 1편)를 정해 요일에 적기.');
+  }
+
+  /* --- 부족할 때 채워 넣는 기본 구멍 --- */
+  var FALLBACK = [
+    [3, '채널 이름·소개를 한 가지로 통일하세요', '플레이스·블로그·SNS가 서로 다른 이름이면 손님이 같은 가게인지 헷갈립니다.', '어디서나 같은 이름 ‘' + kw + '’와 같은 소개 한 줄로 맞추세요.', '플레이스·블로그·SNS 이름과 소개 한 줄을 같은 문구로 맞추기.'],
+    [2, '주 1편 발행 루틴을 만드세요', '한 번에 몰아서 하면 오래 못 갑니다.', '같은 요일 같은 시간에 현장 3컷 + 3줄로 1편씩 올리세요.', '이번 주 발행 요일·시간을 정해 알람 걸기.'],
+    [1, '리뷰 다음 목표는 사진 후기 10개', '리뷰가 이미 충분하면 이제는 사진 후기가 문의를 가릅니다.', '최근 시공 고객 5명에게 사진 후기를 차례로 부탁하세요.', '최근 고객 1명에게 ‘사진 후기’ 부탁하기.']
+  ];
+
+  cand.sort(function(a, b){ return b.prio - a.prio; });
+  var holes = [], seen = {};
+  cand.forEach(function(h){
+    if (holes.length >= 3 || seen[h.t]) return;
+    seen[h.t] = 1; holes.push(h);
+  });
+  FALLBACK.forEach(function(fb){
+    if (holes.length >= 3) return;
+    var h = { prio: fb[0], t: fb[1], w: fb[2], f: fb[3], five: fb[4] };
+    if (seen[h.t]) return;
+    seen[h.t] = 1; holes.push(h);
+  });
+
+  /* --- 추천 키워드 --- */
+  var kwRec = [];
+  function addKw(k){
+    k = String(k || '').replace(/\s+/g, ' ').trim();
+    if (k && kwRec.indexOf(k) === -1 && kwUser.indexOf(k) === -1) kwRec.push(k);
+  }
+  var regionAlts = [];
+  if (regionShort) regionAlts.push(regionShort);
+  if (rTokens.length >= 2 && rTokens[rTokens.length - 2] !== regionShort) regionAlts.push(rTokens[rTokens.length - 2]);
+  if (regionShort && work1) addKw(regionShort + ' ' + work1);
+  if (regionAlts[1] && work1) addKw(regionAlts[1] + ' ' + work1);
+  if (regionShort) addKw(regionShort + ' ' + bizShort);
+  if (work1) addKw(work1 + ' 업체');
+  if (regionShort && work1) addKw(regionShort + ' ' + work1 + ' 비용');
+  if (regionShort && works[1]) addKw(regionShort + ' ' + works[1]);
+  var kwRecOut = kwRec.slice(0, 5);
+  if (!kwRecOut.length) kwRecOut.push(kw);
+
+  /* --- 첫 주 실행 우선순위 3 --- */
+  var helpAction = s.help === '28일 실제 노출사례 파트너 관심'
+    ? '오픈카톡방에 이 진단서를 그대로 보내 28일 실제 노출사례 파트너 상담 받기'
+    : s.help === '30분 원격 진단(9.9만) 관심'
+      ? '오픈카톡방에 이 진단서를 그대로 보내 30분 원격 진단 일정 잡기'
+      : '오픈카톡방에 이 진단서를 그대로 보내 무료 1장 진단 카드 확인하기';
+  var week = [holes[0].five, holes[1].five, helpAction];
+
+  return {
+    bizFull: bizFull, bizShort: bizShort, kw: kw, channels: channels,
+    kwUser: kwUser, kwRec: kwRecOut,
+    set: [
+      { name:'네이버 플레이스', ok: place },
+      { name:'블로그', ok: blog },
+      { name:'인스타·스레드', ok: sns }
+    ],
+    holes: holes, week: week
+  };
+}
+
+/* ============================================================
+   결과 렌더 + 공유
+   ============================================================ */
+function fmtDate(d){
+  function p(n){ return (n < 10 ? '0' : '') + n; }
+  return d.getFullYear() + '.' + p(d.getMonth() + 1) + '.' + p(d.getDate());
+}
+function oneLine(v){ return String(v || '').replace(/\s*\n+\s*/g, ' / ').trim(); }
+
+function buildSummary(d){
+  var s = state, L = [];
+  function line(k, v){ L.push('· ' + k + ': ' + (v && String(v).trim() ? String(v).trim() : '미입력')); }
+  L.push('[바른웍스 · 45초 채널 진단서]');
+  L.push('');
+  L.push('■ 1. 가게 기본·연락 정보');
+  line('상호명/활동명', s.name);
+  line('대표 성함/닉네임', s.owner);
+  line('업종', d.bizFull);
+  line('주력 시공(돈이 되는 작업)', s.mainWork);
+  line('주 활동 지역', s.region);
+  line('대표 연락처', s.contact);
+  line('주소·전화 일치 여부', s.consistency);
+  line('경력', s.career);
+  line('시공 건수(대략)', s.cases);
+  line('주 고객', s.customer);
+  line('자주 해결하는 문제', s.solved);
+  L.push('');
+  L.push('■ 2. 채널·노출·증거 자산');
+  line('운영 채널', d.channels.length ? (d.channels.join(', ') + ' (' + d.channels.length + '개)') : '아직 없음');
+  if (d.channels.length) {
+    L.push('· 채널별 링크/아이디:');
+    d.channels.forEach(function(c){ L.push('    - ' + c + ': ' + (String(s.channelLinks[c] || '').trim() || '미입력')); });
+  } else {
+    L.push('· 채널별 링크/아이디: 미입력');
+  }
+  line('목표 키워드(입력)', d.kwUser.join(', '));
+  line('플레이스 방문자 리뷰 수', s.review);
+  line('블로그·SNS 최근 업로드 주기', s.posting);
+  line('전·후 시공 사진 보유', s.photos);
+  line('현재 주요 유입 경로', s.inflow.join(', '));
+  L.push('');
+  L.push('■ 3. 고민·목표·실행 여건');
+  line('가장 답답한 점', s.pains.join(', '));
+  line('해결하고 싶은 월 목표 문의 수', s.goal);
+  line('객단가(평균 시공 금액대)', s.ticket);
+  line('직접 운영 시간 여력', s.time);
+  line('과거 마케팅·광고 경험/실패', oneLine(s.adHistory));
+  line('원하는 도움 방식', s.help);
+  line('한 문장 소개', s.brandLine);
+  line('꼭 지키는 나만의 원칙', s.brandRule);
+  line('남들은 안 하는데 나는 하는 것', s.brandExtra);
+  line('남들은 포기했는데 해낸 일·사고를 미리 막은 일', s.brandWin);
+  line('나는 왜 이 일을 하나', s.brandWhy);
+  line('결과 받을 방법', s.receive);
+  line('자유 메모', oneLine(s.memo));
+  L.push('');
+  L.push('■ 즉석 진단 요약');
+  L.push('· 운영 채널 ' + d.channels.length + '개 · 기본 3종 세트: ' + d.set.map(function(x){ return x.name + ' ' + (x.ok ? 'O' : 'X'); }).join(' / '));
+  L.push('· 우선 고칠 노출 구멍 Top 3');
+  d.holes.forEach(function(h, i){
+    L.push('  ' + (i + 1) + '. ' + h.t);
+    L.push('     - 왜: ' + h.w);
+    L.push('     - 처방: ' + h.f);
+  });
+  L.push('· 추천 키워드: ' + d.kwRec.join(' / '));
+  L.push('· 첫 주 실행 우선순위');
+  d.week.forEach(function(w, i){ L.push('  ' + (i + 1) + '. ' + w); });
+  L.push('');
+  L.push('진단 페이지: ' + PAGE_URL);
+  return L.join('\n');
+}
+
+function renderResult(){
+  var d = computeDiagnosis(state);
+  $('#diagName').textContent = state.name.trim() || '이름 미입력';
+  $('#diagSub').textContent = [d.bizFull, state.region.trim() || '지역 미입력'].join(' · ');
+  $('#diagDate').textContent = fmtDate(new Date());
+
+  $('#statChannels').textContent = String(d.channels.length);
+  var rv = $('#statReview'); rv.textContent = state.review || '미입력'; rv.classList.toggle('empty', !state.review);
+  var ps = $('#statPosting'); ps.textContent = state.posting || '미입력'; ps.classList.toggle('empty', !state.posting);
+  var ph = $('#statPhotos'); ph.textContent = state.photos || '미입력'; ph.classList.toggle('empty', !state.photos);
+
+  var cc = $('#statChips'); cc.textContent = '';
+  if (d.channels.length) d.channels.forEach(function(c){ cc.appendChild(el('span', 'mchip', c)); });
+  else cc.appendChild(el('span', 'mchip empty', '아직 없음'));
+
+  var sr = $('#setRow'); sr.textContent = '';
+  d.set.forEach(function(x){
+    var it = el('div', 'set-item ' + (x.ok ? 'ok' : 'no'));
+    it.appendChild(el('span', 'st', x.ok ? '✓ 있음' : '○ 없음'));
+    it.appendChild(el('span', 'sn', x.name));
+    sr.appendChild(it);
+  });
+
+  var ol = $('#holeList'); ol.textContent = '';
+  d.holes.forEach(function(h, i){
+    var li = el('li', 'hole');
+    li.appendChild(el('span', 'hole-no', String(i + 1)));
+    var bx = el('div', 'hole-box');
+    bx.appendChild(el('strong', 'hole-t', h.t));
+    bx.appendChild(el('p', 'hole-w', h.w));
+    bx.appendChild(el('p', 'hole-f', '→ ' + h.f));
+    li.appendChild(bx);
+    ol.appendChild(li);
+  });
+
+  var kb = $('#kwBlock'); kb.textContent = '';
+  var row1 = el('div', 'kw-row');
+  row1.appendChild(el('span', 'kw-lab', '목표 키워드'));
+  var w1 = el('div', 'kw-chips');
+  if (d.kwUser.length) d.kwUser.forEach(function(k){ w1.appendChild(el('span', 'kw user', k)); });
+  else w1.appendChild(el('span', 'kw empty', '아직 없음'));
+  row1.appendChild(w1); kb.appendChild(row1);
+  var row2 = el('div', 'kw-row');
+  row2.appendChild(el('span', 'kw-lab', '추천 키워드'));
+  var w2 = el('div', 'kw-chips');
+  d.kwRec.forEach(function(k){ w2.appendChild(el('span', 'kw rec', k)); });
+  row2.appendChild(w2); kb.appendChild(row2);
+
+  var wl = $('#weekList'); wl.textContent = '';
+  d.week.forEach(function(w, i){
+    var li = el('li', 'wk');
+    li.appendChild(el('span', 'wk-no', String(i + 1)));
+    li.appendChild(el('span', 'wk-tx', w));
+    wl.appendChild(li);
+  });
+
+  var hl = $('#helpLine');
+  if (state.help) {
+    hl.hidden = false;
+    hl.textContent = '원하시는 도움: ' + state.help + ' — 오픈카톡방에 이 진단서를 그대로 보내주시면 추가 질문 없이 바로 이어갑니다.';
+  } else {
+    hl.hidden = true; hl.textContent = '';
+  }
+
+  lastSummary = buildSummary(d);
+  $('#summaryBox').value = lastSummary;
+  setHint('', '');
+  return d;
+}
+
+function showResult(scroll){
+  renderResult();
+  introEl.hidden = true; formEl.hidden = true; resultEl.hidden = false;
+  if (scroll !== false) scrollTopInstant();
+  var rt = $('#resTitle');
+  if (rt) { try { rt.focus({ preventScroll: true }); } catch (e) { try { rt.focus(); } catch (e2) {} } }
+}
+
+/* ---- 복사 / 공유 ---- */
+function setHint(msg, cls){
+  var h = $('#shareHint');
+  h.textContent = msg || '';
+  h.className = 'hint' + (cls ? ' ' + cls : '');
+}
+function copyText(text){
+  return new Promise(function(resolve){
+    function fallbackExec(){
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.left = '-9999px'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus(); ta.select();
+        try { ta.setSelectionRange(0, text.length); } catch (e0) {}
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e1) { ok = false; }
+        ta.remove();
+        resolve(!!ok);
+      } catch (e2) { resolve(false); }
+    }
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).then(function(){ resolve(true); }, function(){ fallbackExec(); });
+        return;
+      }
+    } catch (e3) {}
+    fallbackExec();
+  });
+}
+function pulseKakao(){
+  var k = $('#kakaoBtn');
+  k.classList.remove('pulse'); void k.offsetWidth; k.classList.add('pulse');
+}
+function selectSummary(){
+  var ta = $('#summaryBox');
+  try { ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+}
+function copiedFeedback(){
+  setHint('복사됐어요! 오픈카톡방에 붙여넣기 하세요.', 'ok');
+  toast('복사됐어요! 오픈카톡방에 붙여넣기 하세요');
+  pulseKakao();
+}
+function copyFailedFeedback(){
+  selectSummary();
+  setHint('자동 복사가 안 됐어요. 아래 요약 상자를 길게 눌러 전체 복사한 뒤 오픈카톡방에 붙여넣어 주세요.', 'warn');
+  toast('아래 요약 상자를 길게 눌러 복사해 주세요');
+}
+
+$('#copyBtn').addEventListener('click', function(){
+  copyText(lastSummary).then(function(ok){ if (ok) copiedFeedback(); else copyFailedFeedback(); });
+});
+
+function fallbackShare(){
+  copyText(lastSummary).then(function(ok){ if (ok) copiedFeedback(); else copyFailedFeedback(); });
+}
+function handleShareError(err){
+  if (err && err.name === 'AbortError') return; /* 사용자가 공유 창을 닫은 경우 */
+  fallbackShare();
+}
+$('#shareBtn').addEventListener('click', function(){
+  var title = '바른웍스 채널 진단 결과';
+  var text = lastSummary;
+  if (typeof navigator.share === 'function') {
+    var p;
+    try { p = navigator.share({ title: title, text: text }); }
+    catch (err) { handleShareError(err); return; }
+    if (p && typeof p.then === 'function') {
+      p.then(function(){
+        setHint('공유 완료! 오픈카톡방에 보내주시면 진단 카드로 정리해 드립니다.', 'ok');
+      }).catch(function(err){ handleShareError(err); });
+    } else {
+      setHint('공유 창에서 카카오톡·문자를 골라 보내주세요.', 'ok');
+    }
+    return;
+  }
+  fallbackShare();
+});
+
+$('#editBtn').addEventListener('click', function(){
+  state.step = 1; state.view = 'form'; persist(false); showForm();
+});
+
+/* ---------------- 시작 ---------------- */
+syncForm();
+if (state.view === 'result' && state.name.trim() && state.bizType && state.region.trim()) {
+  showResult(false);
+} else {
+  state.view = 'form';
+  introEl.hidden = false; formEl.hidden = false; resultEl.hidden = true;
+  renderStep(false);
+}
+
+})();
+</script>
+</body>
+</html>
