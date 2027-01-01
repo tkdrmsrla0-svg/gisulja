@@ -21,6 +21,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
   :root{
     --navy:#1c2e3c;
@@ -73,7 +76,8 @@
   nav{position:sticky;top:0;z-index:50;background:rgba(252,251,248,.82);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
   nav.scrolled{background:rgba(252,251,248,.96);border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(28,46,60,.07)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .logo{font-weight:800;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+  .logo{display:inline-flex;align-items:center;font-weight:800;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+  .logo .logo-mark{height:32px;width:auto;display:block;flex:none;margin-right:8px}
   .logo span{color:var(--gold)}
   .navlinks{display:flex;align-items:center;gap:30px;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;font-size:15px;font-weight:600}
   .navlinks a{color:var(--navy);text-decoration:none;opacity:.85;transition:.2s}
@@ -183,7 +187,8 @@
   footer .ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:50px}
   footer .contact{font-family:-apple-system,"Malgun Gothic",sans-serif;font-size:14px;opacity:.7;border-top:1px solid rgba(252,251,248,.12);padding-top:30px}
   footer .contact .placeholder{background:rgba(252,251,248,.14);color:var(--cream)}
-  footer .flogo{font-weight:800;font-size:20px;margin-bottom:8px;letter-spacing:-.02em}
+  footer .flogo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:20px;margin-bottom:8px;letter-spacing:-.02em}
+  footer .flogo .flogo-mark{width:32px;height:32px;display:block;border-radius:8px}
   footer .flogo span{color:var(--gold-soft)}
   footer .fmission{font-family:"Nanum Myeongjo",serif;font-size:15px;color:var(--gold-soft);opacity:.95;margin-bottom:6px;letter-spacing:.01em}
 
@@ -225,7 +230,7 @@
 <!-- 1. NAV -->
 <nav>
   <div class="wrap">
-    <a href="#top" class="logo">바른<span>웍스</span></a>
+    <a href="#top" class="logo"><img src="assets/barunworks-mark.png" alt="" class="logo-mark" width="367" height="463">바른<span>웍스</span></a>
     <div class="navlinks">
       <a href="https://storied-starlight-b8497b.netlify.app" target="_blank" rel="noopener">무료진단</a>
       <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener">무료강의</a>
@@ -455,7 +460,7 @@
       <a href="https://geekus.kr/barunworks" target="_blank" rel="noopener" class="btn btn-ghost">무료강의 보기</a>
     </div>
     <div class="contact">
-      <div class="flogo">바른<span>웍스</span></div>
+      <div class="flogo"><img src="assets/favicon-64.png" alt="" class="flogo-mark" width="34" height="34">바른<span>웍스</span></div>
       <p class="fmission">정직한 기술이 이기는 시장을 만듭니다 &middot; BarunWorks</p>
       <p style="margin-top:6px">The Network for Honest Builders &nbsp;|&nbsp; 비전 플랫폼 '믿고'</p>
       <p class="channels" style="margin-top:16px;line-height:2.4">

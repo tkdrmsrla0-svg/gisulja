@@ -9,7 +9,9 @@
 <meta property="og:title" content="바른웍스 — 기술자의 브랜드를 만들어 주는 프로">
 <meta property="og:description" content="기술자의 브랜드를 만들어 주는 프로. 검색 노출부터 문의 전화까지, 일감이 끊이지 않는 구조를 설계합니다.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%231D4ED8'/%3E%3Cpath d='M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z' fill='%23fff'/%3E%3Ccircle cx='32' cy='9' r='4.4' fill='%23F2B24C'/%3E%3C/svg%3E">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script>document.documentElement.className += ' js';</script>
 <style>
 /* ============================================================
@@ -89,7 +91,7 @@ ul,ol{padding:0;list-style:none}
 .site-head.scrolled{box-shadow:0 16px 34px -20px rgba(15,23,42,.22)}
 .head-inner{display:flex;align-items:center;gap:10px;height:54px;padding:0 8px 0 12px}
 .brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;min-height:44px;min-width:0;flex:none}
-.brand svg{width:32px;height:32px;flex:none}
+.brand img.brand-mark{height:34px;width:auto;flex:none;display:block}
 .brand-txt{display:flex;flex-direction:column;line-height:1.15}
 .brand-txt strong{font-size:1.02rem;font-weight:800;letter-spacing:-.03em}
 .brand-txt small{font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:-.01em;margin-top:1px}
@@ -604,7 +606,7 @@ ul,ol{padding:0;list-style:none}
 .foot{margin-top:clamp(52px,8vw,84px);padding-top:24px;border-top:1px solid var(--navy-line);
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
 .foot-brand{display:flex;align-items:center;gap:10px}
-.foot-brand svg{width:34px;height:34px}
+.foot-brand img.foot-logo{height:clamp(64px,7vw,88px);width:auto;display:block}
 .foot-brand strong{display:block;font-size:1.04rem;font-weight:800;letter-spacing:-.02em}
 .foot-brand span{display:block;font-size:.78rem;color:var(--muted);font-weight:600}
 .foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px}
@@ -747,12 +749,7 @@ ul,ol{padding:0;list-style:none}
 <header class="site-head" id="siteHead">
   <div class="head-inner">
     <a class="brand" href="#top" aria-label="바른웍스, 맨 위로">
-      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-        <defs><linearGradient id="lgHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
-        <rect width="40" height="40" rx="11" fill="url(#lgHead)"/>
-        <path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#fff"/>
-        <circle cx="32" cy="9" r="4.4" fill="#F2B24C"/>
-      </svg>
+<img src="../assets/barunworks-mark.png" alt="" class="brand-mark" width="367" height="463">
       <span class="brand-txt"><strong>바른웍스</strong><small>기술자의 브랜드를 만들어 주는 마케팅 프로</small></span>
     </a>
     <nav class="head-nav" aria-label="섹션 바로가기">
@@ -1541,11 +1538,7 @@ ul,ol{padding:0;list-style:none}
 
     <div class="foot">
       <div class="foot-brand">
-        <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-          <rect width="40" height="40" rx="11" fill="#F2B24C"/>
-          <path d="M11 9h10.2c4.4 0 7.2 2.4 7.2 5.9 0 2.6-1.5 4.5-4 5.2 3.1.6 5.1 2.8 5.1 5.8 0 3.9-3.1 6.4-8 6.4H11V9zm6 4.6v4h3.4c1.7 0 2.7-.8 2.7-2s-1-2-2.7-2H17zm0 8v4.6h3.9c1.9 0 3-.9 3-2.3s-1.1-2.3-3-2.3H17z" fill="#0F172A"/>
-        </svg>
-        <div><strong>바른웍스</strong><span>기술자의 브랜드를 만들어 주는 프로</span></div>
+        <img src="../assets/barunworks-logo.png" alt="BarunWorks — The Network for Honest Builders" class="foot-logo" width="820" height="710">
       </div>
       <nav class="foot-links" aria-label="바로가기">
         <a href="https://open.kakao.com/o/gxQ4nhzi" target="_blank" rel="noopener noreferrer">오픈채팅</a>

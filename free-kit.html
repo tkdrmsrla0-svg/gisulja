@@ -18,6 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
   :root{
     --navy:#1c2e3c; --gold:#b4965a; --gold-soft:#d8be8a; --cream:#fcfbf8;
@@ -34,7 +37,7 @@
   header.topbar{position:sticky;top:0;z-index:100;background:var(--navy);color:var(--cream);border-bottom:3px solid var(--gold)}
   .topbar .inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:13px 22px;gap:16px;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:11px}
-  .brand .mark{width:36px;height:36px;border:2px solid var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800}
+  .brand .brand-mark{width:36px;height:36px;display:block;border-radius:9px;flex:none}
   .brand b{font-size:16px;letter-spacing:.5px}
   .brand span{display:block;font-size:11px;color:#b9c4cc}
   .topbar a.home{font-size:13px;color:#cdd6dd;border:1px solid rgba(216,190,138,.4);border-radius:7px;padding:7px 13px}
@@ -110,7 +113,7 @@
 <header class="topbar">
   <div class="inner">
     <div class="brand">
-      <div class="mark">바</div>
+      <img src="assets/favicon-64.png" alt="" class="brand-mark" width="36" height="36">
       <div><b>바른웍스 무료 자료실</b><span>기술자 브랜드 메이커</span></div>
     </div>
     <a class="home" href="index.html">← 홈으로</a>
